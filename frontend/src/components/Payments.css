@@ -1,8 +1,8 @@
+
 .payments {
   padding: 120px 0;
   background: #ffffff;
   position: relative;
-  display: none;
 }
 
 .payments::before {
@@ -12,7 +12,11 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: radial-gradient(circle at 50% 50%, rgba(255, 107, 53, 0.05) 0%, transparent 50%);
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(255, 107, 53, 0.05) 0%,
+    transparent 50%
+  );
   pointer-events: none;
 }
 
@@ -24,9 +28,9 @@
   z-index: 1;
 }
 
-/* Policy Sections */
+/* Common Policy Sections */
 .policy-section {
-  margin-bottom: 0px;
+  margin-bottom: 70px;
 }
 
 .policy-header {
@@ -76,7 +80,11 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(135deg, rgba(255, 107, 53, 0.02), rgba(255, 140, 66, 0.02));
+  background: linear-gradient(
+    135deg,
+    rgba(255, 107, 53, 0.02),
+    rgba(255, 140, 66, 0.02)
+  );
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -144,7 +152,7 @@
   font-weight: 400;
 }
 
-/* Validity Section Specific Styling */
+/* Validity Section */
 .validity-section .policy-title {
   background: linear-gradient(135deg, #ff6b35, #ff8c42);
   -webkit-background-clip: text;
@@ -157,13 +165,16 @@
   box-shadow: 0 15px 50px rgba(255, 107, 53, 0.2);
 }
 
-/* Refund Section Specific Styling */
+/* Refund Section */
 .refund-section {
-  background: linear-gradient(135deg, rgba(231, 76, 60, 0.02), rgba(243, 156, 18, 0.02));
+  background: linear-gradient(
+    135deg,
+    rgba(231, 76, 60, 0.02),
+    rgba(243, 156, 18, 0.02)
+  );
   padding: 60px 0;
   border-radius: 30px;
-  margin: 40px 0;
-  display: none;
+  margin: 40px 0 70px;
 }
 
 .refund-section .policy-title {
@@ -173,12 +184,7 @@
   background-clip: text;
 }
 
-.refund-section .policy-card:hover {
-  border-color: rgba(231, 76, 60, 0.3);
-  box-shadow: 0 15px 50px rgba(231, 76, 60, 0.15);
-}
-
-/* Refund Boxes Styling */
+/* Refund Boxes */
 .refund-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -205,7 +211,11 @@
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(135deg, rgba(231, 76, 60, 0.02), rgba(243, 156, 18, 0.02));
+  background: linear-gradient(
+    135deg,
+    rgba(231, 76, 60, 0.02),
+    rgba(243, 156, 18, 0.02)
+  );
   opacity: 0;
   transition: opacity 0.3s ease;
 }
@@ -248,13 +258,163 @@
   font-weight: 400;
 }
 
+/* Payment and Settlement Policy */
+.payment-policy-section {
+  padding: 85px 0;
+  margin: 50px 0;
+  position: relative;
+}
+
+.payment-policy-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 55px;
+}
+
+.payment-policy-label {
+  display: inline-block;
+  padding: 9px 18px;
+  margin-bottom: 20px;
+  border-radius: 30px;
+  background: rgba(255, 107, 53, 0.09);
+  color: #ed642f;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.payment-policy-title {
+  font-size: 2.8rem;
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -1.2px;
+  color: #1a1a1a;
+  margin-bottom: 18px;
+}
+
+.payment-policy-subtitle {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #707070;
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+.payment-policy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.payment-policy-card {
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 18px;
+  padding: 30px 26px;
+  min-height: 245px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.045);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.payment-policy-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #ff6b35, #ffad65);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.payment-policy-card:hover {
+  border-color: rgba(255, 107, 53, 0.3);
+  box-shadow: 0 16px 40px rgba(255, 107, 53, 0.1);
+}
+
+.payment-policy-card:hover::before {
+  transform: scaleX(1);
+}
+
+.payment-policy-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 15px;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 107, 53, 0.13),
+    rgba(255, 140, 66, 0.08)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.65rem;
+  margin-bottom: 22px;
+}
+
+.payment-policy-card h3 {
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: #202020;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.payment-policy-card p {
+  font-size: 0.92rem;
+  color: #6b6b6b;
+  line-height: 1.75;
+  margin: 0;
+}
+
+.settlement-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  margin-top: 35px;
+  padding: 28px 30px;
+  background: #fff8f3;
+  border: 1px solid rgba(255, 107, 53, 0.2);
+  border-radius: 18px;
+}
+
+.settlement-notice-icon {
+  flex-shrink: 0;
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  font-size: 1.35rem;
+}
+
+.settlement-notice h3 {
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: #242424;
+  margin: 0 0 9px;
+}
+
+.settlement-notice p {
+  font-size: 0.92rem;
+  line-height: 1.75;
+  color: #686868;
+  margin: 0;
+}
+
+/* Trust Section */
 .payments-cta {
   text-align: center;
   background: linear-gradient(135deg, #ff6b35, #ff8c42);
   padding: 4rem 2rem;
   border-radius: 30px;
   border: 1px solid rgba(255, 107, 53, 0.1);
-  display: none;
 }
 
 .cta-content {
@@ -305,101 +465,192 @@
   letter-spacing: 0.1em;
 }
 
+/* Tablet */
+@media (max-width: 1024px) {
+  .payment-policy-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .payment-policy-title {
+    font-size: 2.5rem;
+  }
+}
+
+/* Mobile */
 @media (max-width: 768px) {
   .payments {
     padding: 80px 0;
   }
-  
+
   .payments-container {
     padding: 0 1rem;
   }
-  
-  /* Policy Sections Mobile */
+
   .policy-section {
-    margin-bottom: 0px;
+    margin-bottom: 45px;
   }
-  
+
   .policy-header {
     margin-bottom: 40px;
   }
-  
+
   .policy-title {
     font-size: 2.2rem;
   }
-  
+
   .policy-subtitle {
     font-size: 1rem;
   }
-  
+
   .policy-grid {
     grid-template-columns: 1fr;
     gap: 1.5rem;
   }
-  
+
   .policy-image-container {
     height: 160px;
   }
-  
+
   .policy-content {
     padding: 1.2rem;
   }
-  
+
   .policy-card-title {
     font-size: 1.1rem;
   }
-  
+
   .policy-card-description {
     font-size: 0.9rem;
   }
-  
+
   .policy-icon {
     width: 45px;
     height: 45px;
     font-size: 1.2rem;
   }
-  
+
   .refund-section {
-    padding: 40px 0;
-    margin: 20px 0;
+    padding: 40px 15px;
+    margin: 20px 0 45px;
   }
-  
+
   .refund-grid {
     grid-template-columns: 1fr;
     gap: 1rem;
   }
-  
+
   .refund-box {
     padding: 1.2rem;
   }
-  
+
   .refund-icon {
     width: 50px;
     height: 50px;
     font-size: 1.5rem;
   }
-  
+
   .refund-title {
     font-size: 1rem;
   }
-  
+
   .refund-description {
     font-size: 0.85rem;
   }
-  
-  /* CTA Section Mobile */
+
+  /* Payment Policy Mobile */
+  .payment-policy-section {
+    padding: 50px 0;
+    margin: 25px 0;
+  }
+
+  .payment-policy-header {
+    margin-bottom: 35px;
+  }
+
+  .payment-policy-label {
+    font-size: 0.68rem;
+  }
+
+  .payment-policy-title {
+    font-size: 2rem;
+    letter-spacing: -0.6px;
+  }
+
+  .payment-policy-subtitle {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .payment-policy-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .payment-policy-card {
+    min-height: auto;
+    padding: 25px 22px;
+  }
+
+  .payment-policy-card h3 {
+    font-size: 1.05rem;
+  }
+
+  .payment-policy-card p {
+    font-size: 0.9rem;
+  }
+
+  .settlement-notice {
+    padding: 22px 18px;
+    gap: 12px;
+  }
+
+  .settlement-notice-icon {
+    width: 38px;
+    height: 38px;
+    font-size: 1.1rem;
+  }
+
+  .settlement-notice h3 {
+    font-size: 1rem;
+  }
+
+  .settlement-notice p {
+    font-size: 0.86rem;
+  }
+
+  /* CTA Mobile */
   .cta-title {
     font-size: 2rem;
   }
-  
+
   .payments-cta {
     padding: 3rem 1.5rem;
   }
-  
+
   .ratings {
     gap: 2rem;
   }
-  
+
   .rating-score {
     font-size: 1.5rem;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .payment-policy-title {
+    font-size: 1.75rem;
+  }
+
+  .settlement-notice {
+    flex-direction: column;
+  }
+
+  .ratings {
+    gap: 1.5rem;
+  }
+
+  .cta-title {
+    font-size: 1.7rem;
   }
 }

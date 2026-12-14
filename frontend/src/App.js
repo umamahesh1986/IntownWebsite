@@ -21,6 +21,7 @@ import Ecosystem from './components/Ecosystem';
 import Home from './components/Home';
 import MerchantTerms from './components/MerchantTerms';
 import Download from './components/Download';
+import PaytmWorkes from './components/PaytmWorkes';
 import './App.css';
 
 function HomePage() {
@@ -61,6 +62,8 @@ function App() {
          
             <Route path="/merchantTerms" element={<MerchantTerms />} />
               <Route path="/download" element={<Download />} />
+               <Route path="/PaytmWorkes" element={<PaytmWorkes />} />
+               <Route path="/payments" element={<Payments />} />
              
         </Routes>
       </div>

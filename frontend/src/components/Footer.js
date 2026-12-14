@@ -141,6 +141,14 @@ const Footer = () => {
           name: "Delete Account",
           path: "/Delete-Account",
         },
+        {
+          name: "Paytm Workes",
+          path: "/PaytmWorkes",
+        },
+         {
+          name: "Payments",
+          path: "/Payments",
+        },
       ],
     },
   ];

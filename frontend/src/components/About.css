@@ -1,13 +1,10 @@
+
 .about-page {
   width: 100%;
   overflow: hidden;
   background: #ffffff;
   color: #171717;
-  font-family:
-    Inter,
-    "Helvetica Neue",
-    Arial,
-    sans-serif;
+  font-family: Inter, "Helvetica Neue", Arial, sans-serif;
 }
 
 .about-page *,
@@ -15,7 +12,6 @@
 .about-page *::after {
   box-sizing: border-box;
 }
-
 
 /* HERO */
 
@@ -47,7 +43,6 @@
   z-index: 2;
 }
 
-
 /* LABEL */
 
 .about-label {
@@ -78,10 +73,8 @@
 }
 
 .about-hero .about-label {
-  box-shadow:
-    0 8px 25px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
 }
-
 
 /* HERO HEADING */
 
@@ -92,14 +85,12 @@
   line-height: 0.98;
   letter-spacing: -4px;
   font-weight: 800;
-  text-shadow:
-    0 5px 25px rgba(0, 0, 0, 0.25);
+  text-shadow: 0 5px 25px rgba(0, 0, 0, 0.25);
 }
 
 .about-hero h1 span {
   color: #f58220;
 }
-
 
 /* HERO TEXT */
 
@@ -109,18 +100,287 @@
   color: rgba(255, 255, 255, 0.9);
   font-size: 18px;
   line-height: 1.75;
-  text-shadow:
-    0 3px 15px rgba(0, 0, 0, 0.3);
+  text-shadow: 0 3px 15px rgba(0, 0, 0, 0.3);
 }
 
+/* LINE OF BUSINESS */
+
+.about-lob {
+  width: 100%;
+  padding: 105px clamp(24px, 6vw, 90px);
+  background:
+    radial-gradient(
+      circle at 5% 10%,
+      rgba(245, 130, 32, 0.07),
+      transparent 30%
+    ),
+    linear-gradient(180deg, #ffffff 0%, #fffaf6 100%);
+}
+
+.about-lob-intro {
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.about-lob-intro .about-label {
+  margin-bottom: 22px;
+}
+
+.about-lob-intro h2 {
+  margin: 0;
+  color: #191919;
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.08;
+  letter-spacing: -2.8px;
+  font-weight: 800;
+}
+
+.about-lob-intro h2 span {
+  color: #f58220;
+}
+
+.about-lob-intro > p {
+  max-width: 850px;
+  margin: 25px auto 0;
+  color: #696969;
+  font-size: 17px;
+  line-height: 1.9;
+  font-weight: 400;
+}
+
+.about-lob-content {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* BUSINESS CATEGORIES PANEL */
+
+.about-lob-category-panel {
+  position: relative;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 55px;
+  padding: 55px;
+  overflow: hidden;
+  border: 1px solid #f1e5db;
+  border-radius: 28px;
+  background: #ffffff;
+  box-shadow: 0 18px 55px rgba(65, 39, 19, 0.055);
+}
+
+.about-lob-category-panel::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  top: -180px;
+  right: -100px;
+  border-radius: 50%;
+  background: rgba(245, 130, 32, 0.07);
+  pointer-events: none;
+}
+
+.about-lob-panel-heading {
+  position: relative;
+  z-index: 1;
+  align-self: center;
+}
+
+.about-lob-overline {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #f58220;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  line-height: 1.4;
+}
+
+.about-lob-panel-heading h3,
+.about-lob-services-heading h3 {
+  margin: 0;
+  color: #202020;
+  font-size: clamp(29px, 3vw, 39px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  font-weight: 800;
+}
+
+.about-lob-panel-heading p {
+  max-width: 390px;
+  margin: 18px 0 0;
+  color: #777777;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.about-lob-category-list {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: center;
+  gap: 13px;
+}
+
+.about-lob-category-item {
+  min-height: 62px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 14px 16px;
+  border: 1px solid #f1e9e2;
+  border-radius: 13px;
+  background: #fffdfb;
+  color: #424242;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 600;
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.about-lob-category-item:hover {
+  transform: translateY(-3px);
+  border-color: rgba(245, 130, 32, 0.4);
+  background: #fff8f1;
+}
+
+.about-lob-check {
+  width: 23px;
+  height: 23px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #fff0e2;
+}
+
+.about-lob-check span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #f58220;
+}
+
+/* SERVICES */
+
+.about-lob-services {
+  margin-top: 75px;
+}
+
+.about-lob-services-heading {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.about-lob-services-heading .about-lob-overline {
+  margin-bottom: 14px;
+}
+
+.about-lob-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.about-lob-service-card {
+  position: relative;
+  min-height: 245px;
+  padding: 30px;
+  overflow: hidden;
+  border: 1px solid #eee5dd;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 8px 28px rgba(40, 25, 12, 0.035);
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.about-lob-service-card::before {
+  content: "";
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  top: -95px;
+  right: -85px;
+  border-radius: 50%;
+  background: rgba(245, 130, 32, 0.075);
+  transition: transform 0.4s ease;
+}
+
+.about-lob-service-card:hover {
+  border-color: rgba(245, 130, 32, 0.4);
+  box-shadow: 0 17px 38px rgba(40, 25, 12, 0.075);
+}
+
+.about-lob-service-card:hover::before {
+  transform: scale(1.5);
+}
+
+.about-lob-service-icon {
+  position: relative;
+  z-index: 1;
+  width: 49px;
+  height: 49px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+  border: 1px solid rgba(245, 130, 32, 0.18);
+  border-radius: 15px;
+  background: linear-gradient(135deg, #fff5eb, #ffead8);
+  color: #ed741b;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.about-lob-service-card h4 {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 11px;
+  color: #222222;
+  font-size: 17px;
+  line-height: 1.4;
+  font-weight: 750;
+}
+
+.about-lob-service-card p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #777777;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.about-lob-service-line {
+  position: absolute;
+  bottom: 0;
+  left: 30px;
+  width: 38px;
+  height: 3px;
+  border-radius: 10px 10px 0 0;
+  background: #f58220;
+  transition: width 0.3s ease;
+}
+
+.about-lob-service-card:hover .about-lob-service-line {
+  width: calc(100% - 60px);
+}
 
 /* FOUNDER STORY */
 
 .about-story {
   width: 100%;
-  padding:
-    105px
-    clamp(24px, 6vw, 90px);
+  padding: 105px clamp(24px, 6vw, 90px);
   background: #fffaf6;
 }
 
@@ -155,7 +415,6 @@
   line-height: 1.7;
 }
 
-
 /* STORY GRID */
 
 .about-story-grid {
@@ -163,11 +422,9 @@
   max-width: 1250px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns:
-    repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
 }
-
 
 /* STORY CARD */
 
@@ -179,8 +436,7 @@
   border: 1px solid #eee5de;
   border-radius: 20px;
   background: #ffffff;
-  box-shadow:
-    0 7px 24px rgba(0, 0, 0, 0.025);
+  box-shadow: 0 7px 24px rgba(0, 0, 0, 0.025);
   transition:
     transform 0.35s ease,
     box-shadow 0.35s ease;
@@ -200,10 +456,8 @@
 
 .about-story-card:hover {
   transform: translateY(-5px);
-  box-shadow:
-    0 15px 35px rgba(0, 0, 0, 0.06);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
 }
-
 
 /* STORY ACCENT */
 
@@ -216,7 +470,6 @@
   background: #f58220;
 }
 
-
 /* STORY TITLE */
 
 .about-story-card h3 {
@@ -228,7 +481,6 @@
   font-weight: 750;
 }
 
-
 /* STORY DESCRIPTION */
 
 .about-story-card p {
@@ -239,14 +491,11 @@
   line-height: 1.7;
 }
 
-
 /* MISSION + VISION */
 
 .about-values {
   width: 100%;
-  padding:
-    85px
-    clamp(24px, 6vw, 90px);
+  padding: 85px clamp(24px, 6vw, 90px);
   background: #ffffff;
 }
 
@@ -255,11 +504,9 @@
   max-width: 1280px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns:
-    repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 25px;
 }
-
 
 /* VALUE CARD */
 
@@ -273,8 +520,7 @@
   overflow: hidden;
   border-radius: 24px;
   border: 1px solid rgba(245, 130, 32, 0.15);
-  box-shadow:
-    0 10px 32px rgba(0, 0, 0, 0.045);
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.045);
   transition:
     transform 0.35s ease,
     box-shadow 0.35s ease;
@@ -304,7 +550,6 @@
   pointer-events: none;
 }
 
-
 /* MISSION / VISION HEADING */
 
 .about-value-card h3.about-label {
@@ -329,7 +574,6 @@
   display: none;
 }
 
-
 /* MISSION / VISION TEXT */
 
 .about-value-card p {
@@ -343,39 +587,24 @@
   font-weight: 500;
 }
 
-
 /* MISSION */
 
 .about-mission-card {
-  background:
-    linear-gradient(
-      135deg,
-      #fffaf6 0%,
-      #fff3e8 100%
-    );
+  background: linear-gradient(135deg, #fffaf6 0%, #fff3e8 100%);
 }
-
 
 /* VISION */
 
 .about-vision-card {
-  background:
-    linear-gradient(
-      135deg,
-      #ffffff 0%,
-      #fff8f2 100%
-    );
+  background: linear-gradient(135deg, #ffffff 0%, #fff8f2 100%);
 }
-
 
 /* VALUE HOVER */
 
 .about-value-card:hover {
   transform: translateY(-7px);
-  box-shadow:
-    0 20px 45px rgba(0, 0, 0, 0.075);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.075);
 }
-
 
 /* FINAL FOUNDER STORY */
 
@@ -395,22 +624,16 @@
   padding: 65px;
   border-radius: 30px;
   background: #1a1a1a;
-  box-shadow:
-    0 30px 80px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.12);
   text-align: center;
 }
-
 
 /* FOUNDER TEXT */
 
 .about-founder-text {
   max-width: 780px;
   margin: 0 auto;
-  font-family:
-    Gilroy,
-    Inter,
-    Arial,
-    sans-serif;
+  font-family: Gilroy, Inter, Arial, sans-serif;
   font-size: 29px;
   line-height: 1.65;
   font-style: italic;
@@ -429,15 +652,12 @@
   display: inline;
 }
 
-
 /* SIGNATURE */
 
 .about-founder-signature {
   margin-top: 50px;
   padding-top: 28px;
-  border-top:
-    1px solid
-    rgba(255, 255, 255, 0.1);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
   text-align: center;
 }
 
@@ -453,11 +673,9 @@
   font-size: 16px;
 }
 
-
 /* LAPTOP */
 
 @media (max-width: 1100px) {
-
   .about-hero {
     min-height: 650px;
   }
@@ -467,8 +685,7 @@
   }
 
   .about-story-grid {
-    grid-template-columns:
-      repeat(2, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .about-value-card {
@@ -483,19 +700,24 @@
   .about-value-card p {
     font-size: 15px;
   }
-}
 
+  .about-lob-category-panel {
+    gap: 30px;
+    padding: 40px;
+  }
+
+  .about-lob-service-card {
+    padding: 25px;
+  }
+}
 
 /* TABLET */
 
 @media (max-width: 900px) {
-
   .about-hero {
     min-height: 620px;
-    padding:
-      70px 30px 80px;
-    background-position:
-      65% center;
+    padding: 70px 30px 80px;
+    background-position: 65% center;
   }
 
   .about-hero-inner {
@@ -515,14 +737,43 @@
     font-size: 16px;
   }
 
+  .about-lob {
+    padding: 80px 30px;
+  }
+
+  .about-lob-intro {
+    margin-bottom: 45px;
+  }
+
+  .about-lob-category-panel {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 35px;
+  }
+
+  .about-lob-panel-heading {
+    text-align: center;
+  }
+
+  .about-lob-panel-heading p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .about-lob-service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-lob-services {
+    margin-top: 55px;
+  }
+
   .about-story {
-    padding:
-      80px 30px;
+    padding: 80px 30px;
   }
 
   .about-values {
-    padding:
-      70px 30px;
+    padding: 70px 30px;
   }
 
   .about-values-grid {
@@ -531,8 +782,7 @@
 
   .about-value-card {
     min-height: 210px;
-    padding:
-      30px 32px;
+    padding: 30px 32px;
   }
 
   .about-value-card h3.about-label {
@@ -545,8 +795,7 @@
   }
 
   .about-founder-card {
-    padding:
-      50px 35px;
+    padding: 50px 35px;
   }
 
   .about-founder-text {
@@ -554,11 +803,9 @@
   }
 }
 
-
 /* MOBILE CENTER */
 
 @media (max-width: 700px) {
-
   .about-page {
     width: 100%;
     overflow-x: hidden;
@@ -568,14 +815,12 @@
   .about-hero {
     width: 100%;
     min-height: 620px;
-    padding:
-      55px 18px 70px;
+    padding: 55px 18px 70px;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
-    background-position:
-      center center;
+    background-position: center center;
     background-size: cover;
   }
 
@@ -602,10 +847,8 @@
   .about-hero .about-label {
     display: inline-flex;
     width: fit-content;
-    margin:
-      0 auto 20px;
-    padding:
-      9px 15px;
+    margin: 0 auto 20px;
+    padding: 9px 15px;
     font-size: 13px;
     letter-spacing: 1.5px;
     text-align: center;
@@ -632,25 +875,137 @@
   .about-hero-content > p {
     width: 100%;
     max-width: 500px;
-    margin:
-      22px auto 0;
+    margin: 22px auto 0;
     text-align: center;
     font-size: 15px;
     line-height: 1.7;
   }
 
+  /* LOB MOBILE */
+
+  .about-lob {
+    width: 100%;
+    padding: 70px 18px;
+    text-align: center;
+  }
+
+  .about-lob-intro {
+    width: 100%;
+    margin: 0 auto 42px;
+    text-align: center;
+  }
+
+  .about-lob-intro .about-label {
+    margin: 0 auto 20px;
+  }
+
+  .about-lob-intro h2 {
+    font-size: 38px;
+    line-height: 1.08;
+    letter-spacing: -1.8px;
+  }
+
+  .about-lob-intro > p {
+    margin: 20px auto 0;
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: center;
+  }
+
+  .about-lob-category-panel {
+    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 28px 20px;
+    border-radius: 21px;
+    text-align: center;
+  }
+
+  .about-lob-panel-heading {
+    text-align: center;
+  }
+
+  .about-lob-panel-heading h3,
+  .about-lob-services-heading h3 {
+    font-size: 29px;
+    letter-spacing: -1px;
+  }
+
+  .about-lob-panel-heading p {
+    margin: 15px auto 0;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .about-lob-category-list {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    text-align: left;
+  }
+
+  .about-lob-category-item {
+    min-height: 56px;
+    padding: 12px 13px;
+    font-size: 13px;
+    text-align: left;
+  }
+
+  .about-lob-services {
+    margin-top: 50px;
+  }
+
+  .about-lob-services-heading {
+    margin-bottom: 25px;
+    text-align: center;
+  }
+
+  .about-lob-service-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .about-lob-service-card {
+    min-height: auto;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+  }
+
+  .about-lob-service-icon {
+    margin: 0 auto 18px;
+  }
+
+  .about-lob-service-card h4 {
+    font-size: 17px;
+    text-align: center;
+  }
+
+  .about-lob-service-card p {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .about-lob-service-line {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .about-lob-service-card:hover .about-lob-service-line {
+    width: 55px;
+  }
+
+  /* EXISTING STORY MOBILE */
+
   .about-story {
     width: 100%;
-    padding:
-      70px 18px;
+    padding: 70px 18px;
     text-align: center;
   }
 
   .about-section-heading {
     width: 100%;
     max-width: 100%;
-    margin:
-      0 auto 42px;
+    margin: 0 auto 42px;
     text-align: center;
     display: flex;
     flex-direction: column;
@@ -660,8 +1015,7 @@
   .about-section-heading .about-label {
     display: inline-flex;
     width: fit-content;
-    margin:
-      0 auto 20px;
+    margin: 0 auto 20px;
     text-align: center;
   }
 
@@ -677,8 +1031,7 @@
   .about-section-heading p {
     width: 100%;
     max-width: 600px;
-    margin:
-      20px auto 0;
+    margin: 20px auto 0;
     text-align: center;
     font-size: 15px;
     line-height: 1.7;
@@ -712,14 +1065,12 @@
   .about-story-accent {
     width: 40px;
     height: 4px;
-    margin:
-      0 auto 32px;
+    margin: 0 auto 32px;
   }
 
   .about-story-card h3 {
     width: 100%;
-    margin:
-      0 auto 13px;
+    margin: 0 auto 13px;
     text-align: center;
     font-size: 19px;
   }
@@ -734,8 +1085,7 @@
 
   .about-values {
     width: 100%;
-    padding:
-      65px 18px;
+    padding: 65px 18px;
     text-align: center;
   }
 
@@ -751,8 +1101,7 @@
   .about-value-card {
     width: 100%;
     min-height: 190px;
-    padding:
-      30px 24px;
+    padding: 30px 24px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -768,8 +1117,7 @@
   .about-value-card h3.about-label {
     display: block;
     width: 100%;
-    margin:
-      0 auto 14px;
+    margin: 0 auto 14px;
     padding: 0;
     text-align: center;
     font-size: 25px;
@@ -789,8 +1137,7 @@
   .about-founder-section {
     width: 100%;
     min-height: 120vh;
-    padding:
-      40px 12px;
+    padding: 40px 12px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -800,8 +1147,7 @@
   .about-founder-card {
     width: 100%;
     max-width: 500px;
-    padding:
-      40px 20px;
+    padding: 40px 20px;
     margin: 0 auto;
     border-radius: 22px;
     text-align: center;
@@ -818,8 +1164,7 @@
 
   .about-founder-paragraph {
     width: 100%;
-    margin:
-      0 auto 25px;
+    margin: 0 auto 25px;
     text-align: center;
   }
 
@@ -829,8 +1174,7 @@
 
   .about-founder-signature {
     width: 100%;
-    margin:
-      35px auto 0;
+    margin: 35px auto 0;
     padding-top: 28px;
     text-align: center;
   }
@@ -845,26 +1189,22 @@
 
   .about-founder-role {
     width: 100%;
-    margin:
-      8px auto 0;
+    margin: 8px auto 0;
     font-size: 14px;
     text-align: center;
   }
 }
 
-
 /* SMALL MOBILE */
 
 @media (max-width: 380px) {
-
   .about-page {
     text-align: center;
   }
 
   .about-hero {
     min-height: 590px;
-    padding:
-      50px 16px 65px;
+    padding: 50px 16px 65px;
     text-align: center;
   }
 
@@ -886,15 +1226,42 @@
   }
 
   .about-hero-content > p {
-    margin:
-      20px auto 0;
+    margin: 20px auto 0;
     font-size: 14.5px;
     text-align: center;
   }
 
+  .about-lob {
+    padding: 60px 16px;
+  }
+
+  .about-lob-intro h2 {
+    font-size: 35px;
+  }
+
+  .about-lob-intro > p {
+    font-size: 14px;
+  }
+
+  .about-lob-category-panel {
+    padding: 25px 16px;
+  }
+
+  .about-lob-panel-heading h3,
+  .about-lob-services-heading h3 {
+    font-size: 26px;
+  }
+
+  .about-lob-category-item {
+    font-size: 12.5px;
+  }
+
+  .about-lob-service-card {
+    padding: 23px 19px;
+  }
+
   .about-story {
-    padding:
-      65px 16px;
+    padding: 65px 16px;
     text-align: center;
   }
 
@@ -909,14 +1276,12 @@
   }
 
   .about-story-card {
-    padding:
-      25px 22px;
+    padding: 25px 22px;
     text-align: center;
   }
 
   .about-story-accent {
-    margin:
-      0 auto 28px;
+    margin: 0 auto 28px;
   }
 
   .about-story-card h3,
@@ -925,15 +1290,13 @@
   }
 
   .about-values {
-    padding:
-      60px 16px;
+    padding: 60px 16px;
     text-align: center;
   }
 
   .about-value-card {
     min-height: 180px;
-    padding:
-      25px 22px;
+    padding: 25px 22px;
     text-align: center;
   }
 
@@ -950,14 +1313,12 @@
   }
 
   .about-founder-section {
-    padding:
-      35px 10px;
+    padding: 35px 10px;
     text-align: center;
   }
 
   .about-founder-card {
-    padding:
-      32px 17px;
+    padding: 32px 17px;
     text-align: center;
   }
 
@@ -976,17 +1337,14 @@
   }
 }
 
-
 /* VERY SMALL DEVICES */
 
 @media (max-width: 360px) {
-
   .about-hero {
     min-height: 570px;
     padding-left: 15px;
     padding-right: 15px;
-    background-position:
-      center center;
+    background-position: center center;
     text-align: center;
   }
 
@@ -1006,6 +1364,34 @@
     text-align: center;
   }
 
+  .about-lob {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .about-lob-intro h2 {
+    font-size: 33px;
+  }
+
+  .about-lob-panel-heading h3,
+  .about-lob-services-heading h3 {
+    font-size: 24px;
+  }
+
+  .about-lob-category-panel {
+    padding: 22px 14px;
+  }
+
+  .about-lob-category-item {
+    gap: 10px;
+    padding: 11px;
+    font-size: 12px;
+  }
+
+  .about-lob-service-card {
+    padding: 21px 16px;
+  }
+
   .about-story {
     padding-left: 15px;
     padding-right: 15px;
@@ -1022,8 +1408,7 @@
   }
 
   .about-story-card {
-    padding:
-      23px 20px;
+    padding: 23px 20px;
     text-align: center;
   }
 
@@ -1040,8 +1425,7 @@
 
   .about-value-card {
     min-height: 175px;
-    padding:
-      23px 20px;
+    padding: 23px 20px;
     text-align: center;
   }
 
@@ -1057,8 +1441,7 @@
   }
 
   .about-founder-card {
-    padding:
-      30px 16px;
+    padding: 30px 16px;
     text-align: center;
   }
 
@@ -1077,13 +1460,13 @@
   }
 }
 
-
 /* REDUCED MOTION */
 
 @media (prefers-reduced-motion: reduce) {
-
   .about-story-card,
-  .about-value-card {
+  .about-value-card,
+  .about-lob-category-item,
+  .about-lob-service-card {
     transition: none;
   }
 }

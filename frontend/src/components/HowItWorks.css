@@ -1,3 +1,4 @@
+
 .how-it-works-page {
   width: 100%;
   min-height: 100vh;
@@ -1331,6 +1332,260 @@
   .hiw-flow-item,
   .hiw-network-card,
   .hiw-ecosystem-item {
+    transition: none;
+  }
+}
+
+/* CUSTOMER JOURNEY SECTION */
+
+.hiw-customer-journey-section {
+  position: relative;
+  width: 100%;
+  padding: 100px 0;
+  overflow: hidden;
+  background: #fffaf5;
+}
+
+.hiw-journey-header {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.hiw-journey-header h2 {
+  margin: 27px 0 0;
+  color: #171717;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -2.5px;
+}
+
+.hiw-journey-header h2 span {
+  color: #f58220;
+}
+
+.hiw-journey-header p {
+  margin: 20px 0 0;
+  color: #666666;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.hiw-journey-grid {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.hiw-journey-card {
+  position: relative;
+  min-height: 120px;
+  padding: 25px;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  border: 1px solid rgba(245, 130, 32, 0.15);
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 35px rgba(32, 22, 14, 0.045);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.hiw-journey-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(245, 130, 32, 0.45);
+  box-shadow: 0 20px 45px rgba(245, 130, 32, 0.11);
+}
+
+.hiw-journey-number {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(245, 130, 32, 0.2);
+  border-radius: 14px;
+  background: linear-gradient(
+    135deg,
+    #fff0e1,
+    #fffaf5
+  );
+  color: #f58220;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.hiw-journey-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.hiw-journey-content p {
+  margin: 3px 0 0;
+  color: #424242;
+  font-size: 15px;
+  line-height: 1.7;
+  font-weight: 550;
+}
+
+.hiw-journey-indicator {
+  flex-shrink: 0;
+  margin-top: 8px;
+  color: #f58220;
+  font-size: 21px;
+  font-weight: 600;
+  transition: transform 0.3s ease;
+}
+
+.hiw-journey-card:hover .hiw-journey-indicator {
+  transform: translateX(4px);
+}
+
+/* CUSTOMER JOURNEY TABLET */
+
+@media (max-width: 1000px) {
+  .hiw-customer-journey-section {
+    padding: 85px 0;
+  }
+
+  .hiw-journey-grid {
+    gap: 16px;
+  }
+
+  .hiw-journey-card {
+    padding: 22px;
+    gap: 16px;
+  }
+}
+
+/* CUSTOMER JOURNEY MOBILE */
+
+@media (max-width: 767px) {
+  .hiw-customer-journey-section {
+    padding: 75px 0;
+  }
+
+  .hiw-journey-header {
+    margin-bottom: 38px;
+    padding: 0 5px;
+  }
+
+  .hiw-journey-header h2 {
+    margin-top: 22px;
+    font-size: clamp(34px, 9vw, 46px);
+    letter-spacing: -2px;
+  }
+
+  .hiw-journey-header p {
+    margin-top: 16px;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .hiw-journey-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .hiw-journey-card {
+    min-height: 100px;
+    padding: 20px 17px;
+    gap: 14px;
+    border-radius: 16px;
+    text-align: left;
+  }
+
+  .hiw-journey-number {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    font-size: 15px;
+  }
+
+  .hiw-journey-content p {
+    margin-top: 2px;
+    font-size: 14px;
+    line-height: 1.65;
+    text-align: left;
+  }
+
+  .hiw-journey-indicator {
+    margin-top: 6px;
+    font-size: 18px;
+  }
+}
+
+/* CUSTOMER JOURNEY SMALL MOBILE */
+
+@media (max-width: 420px) {
+  .hiw-customer-journey-section {
+    padding: 65px 0;
+  }
+
+  .hiw-journey-header {
+    margin-bottom: 32px;
+  }
+
+  .hiw-journey-header h2 {
+    font-size: 33px;
+    letter-spacing: -1.8px;
+  }
+
+  .hiw-journey-header p {
+    font-size: 13.5px;
+  }
+
+  .hiw-journey-grid {
+    gap: 12px;
+  }
+
+  .hiw-journey-card {
+    min-height: 92px;
+    padding: 17px 14px;
+    gap: 12px;
+  }
+
+  .hiw-journey-number {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    font-size: 14px;
+  }
+
+  .hiw-journey-content p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .hiw-journey-indicator {
+    font-size: 16px;
+  }
+}
+
+/* CUSTOMER JOURNEY MOTION ACCESSIBILITY */
+
+@media (hover: none) {
+  .hiw-journey-card:hover {
+    transform: none;
+  }
+
+  .hiw-journey-card:hover .hiw-journey-indicator {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hiw-journey-card,
+  .hiw-journey-indicator {
     transition: none;
   }
 }
