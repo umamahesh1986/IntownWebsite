@@ -1,405 +1,197 @@
-.payments {
-  padding: 120px 0;
-  background: #ffffff;
-  position: relative;
-  display: none;
-}
 
-.payments::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: radial-gradient(circle at 50% 50%, rgba(255, 107, 53, 0.05) 0%, transparent 50%);
-  pointer-events: none;
-}
-
-.payments-container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 2rem;
-  position: relative;
-  z-index: 1;
-}
-
-/* Policy Sections */
-.policy-section {
-  margin-bottom: 0px;
-}
-
-.policy-header {
-  text-align: center;
-  margin-bottom: 60px;
-}
-
-.policy-title {
-  font-size: 3rem;
-  font-weight: 900;
-  line-height: 1.1;
-  color: #1a1a1a;
-  margin-bottom: 1rem;
-  letter-spacing: -0.02em;
-}
-
-.policy-subtitle {
-  font-size: 1.2rem;
-  color: #666;
-  line-height: 1.6;
-  max-width: 600px;
-  margin: 0 auto;
-  font-weight: 400;
-}
-
-.policy-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 2rem;
-}
-
-.policy-card {
-  background: #ffffff;
-  border-radius: 20px;
-  border: 1px solid rgba(255, 107, 53, 0.1);
-  transition: all 0.3s ease;
-  cursor: pointer;
-  position: relative;
-  overflow: hidden;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-}
-
-.policy-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: linear-gradient(135deg, rgba(255, 107, 53, 0.02), rgba(255, 140, 66, 0.02));
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-
-.policy-card:hover::before {
-  opacity: 1;
-}
-
-.policy-card:hover {
-  border-color: rgba(255, 107, 53, 0.3);
-  box-shadow: 0 15px 50px rgba(255, 107, 53, 0.15);
-  transform: translateY(-8px);
-}
-
-.policy-image-container {
-  position: relative;
-  height: 180px;
-  overflow: hidden;
-  border-radius: 20px 20px 0 0;
-}
-
-.policy-image {
+.payment-flow {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.3s ease;
-}
-
-.policy-card:hover .policy-image {
-  transform: scale(1.05);
-}
-
-.policy-icon {
-  position: absolute;
-  top: 15px;
-  right: 15px;
-  width: 50px;
-  height: 50px;
-  border-radius: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.5rem;
-  color: white !important;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-  z-index: 2;
-}
-
-.policy-content {
-  padding: 1.5rem;
-}
-
-.policy-card-title {
-  font-size: 1.2rem;
-  font-weight: 800;
-  color: #1a1a1a;
-  margin-bottom: 0.8rem;
-  line-height: 1.2;
-}
-
-.policy-card-description {
-  font-size: 0.95rem;
-  color: #666;
-  line-height: 1.5;
-  font-weight: 400;
-}
-
-/* Validity Section Specific Styling */
-.validity-section .policy-title {
-  background: linear-gradient(135deg, #ff6b35, #ff8c42);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.validity-section .policy-card:hover {
-  border-color: rgba(255, 107, 53, 0.4);
-  box-shadow: 0 15px 50px rgba(255, 107, 53, 0.2);
-}
-
-/* Refund Section Specific Styling */
-.refund-section {
-  background: linear-gradient(135deg, rgba(231, 76, 60, 0.02), rgba(243, 156, 18, 0.02));
-  padding: 60px 0;
-  border-radius: 30px;
-  margin: 40px 0;
-  display: none;
-}
-
-.refund-section .policy-title {
-  background: linear-gradient(135deg, #e74c3c, #f39c12);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.refund-section .policy-card:hover {
-  border-color: rgba(231, 76, 60, 0.3);
-  box-shadow: 0 15px 50px rgba(231, 76, 60, 0.15);
-}
-
-/* Refund Boxes Styling */
-.refund-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 1.5rem;
-}
-
-.refund-box {
+  padding: 55px 6% 60px;
   background: #ffffff;
-  padding: 1.5rem;
-  border-radius: 15px;
-  text-align: center;
-  border: 1px solid rgba(231, 76, 60, 0.1);
-  transition: all 0.3s ease;
-  cursor: pointer;
-  position: relative;
-  overflow: hidden;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  color: #171717;
+  box-sizing: border-box;
+  font-family: inherit;
 }
 
-.refund-box::before {
+.payment-flow * {
+  box-sizing: border-box;
+}
+
+.payment-flow-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.payment-flow-header h1 {
+  font-size: 36px;
+  font-weight: 750;
+  margin: 0 0 12px;
+  color: #171717;
+}
+
+.payment-flow-header h1 span {
+  color: #f58220;
+}
+
+.payment-flow-header p {
+  color: #626262;
+  font-size: 15px;
+  margin: 0;
+}
+
+.payment-heading-line {
+  width: 40px;
+  height: 3px;
+  background: #f58220;
+  margin: 17px auto 0;
+  border-radius: 5px;
+}
+
+/* Timeline */
+
+.payment-timeline {
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.payment-timeline::before {
   content: '';
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: linear-gradient(135deg, rgba(231, 76, 60, 0.02), rgba(243, 156, 18, 0.02));
-  opacity: 0;
-  transition: opacity 0.3s ease;
+  left: 24px;
+  top: 25px;
+  bottom: 25px;
+  width: 2px;
+  background: #ffd1ad;
 }
 
-.refund-box:hover::before {
-  opacity: 1;
-}
-
-.refund-box:hover {
-  border-color: rgba(231, 76, 60, 0.3);
-  box-shadow: 0 8px 25px rgba(231, 76, 60, 0.15);
-  transform: translateY(-5px);
-}
-
-.refund-icon {
-  width: 60px;
-  height: 60px;
-  border-radius: 15px;
+.payment-timeline-item {
+  position: relative;
   display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: 1.8rem;
-  margin: 0 auto 1rem;
-  color: white;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  gap: 28px;
+  margin-bottom: 12px;
 }
 
-.refund-title {
-  font-size: 1.1rem;
+.payment-number {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 50%;
+  background: #f58220;
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 750;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+  box-shadow: 0 3px 10px rgba(245, 130, 32, 0.2);
+}
+
+.payment-step-card {
+  flex: 1;
+  padding: 19px 22px;
+  border: 1px solid #e8e8e8;
+  border-radius: 11px;
+  background: #ffffff;
+  transition: all 0.25s ease;
+}
+
+.payment-step-card:hover {
+  border-color: #f58220;
+  transform: translateX(4px);
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
+}
+
+.payment-step-card h3 {
+  font-size: 16px;
   font-weight: 700;
-  color: #1a1a1a;
-  margin-bottom: 0.8rem;
-  line-height: 1.3;
+  margin: 0 0 7px;
+  color: #171717;
 }
 
-.refund-description {
-  font-size: 0.9rem;
-  color: #666;
-  line-height: 1.5;
-  font-weight: 400;
-}
-
-.payments-cta {
-  text-align: center;
-  background: linear-gradient(135deg, #ff6b35, #ff8c42);
-  padding: 4rem 2rem;
-  border-radius: 30px;
-  border: 1px solid rgba(255, 107, 53, 0.1);
-  display: none;
-}
-
-.cta-content {
-  max-width: 600px;
-  margin: 0 auto;
-}
-
-.cta-title {
-  font-size: 2.5rem;
-  font-weight: 800;
-  color: #1a1a1a;
-  margin-bottom: 0.5rem;
-  line-height: 1.2;
-}
-
-.cta-subtitle {
-  font-size: 1.1rem;
-  color: #1a1a1a;
+.payment-step-card p {
+  font-size: 14px;
   line-height: 1.6;
-  margin-bottom: 2rem;
-  font-weight: 400;
+  color: #555;
+  margin: 0;
 }
 
-.ratings {
-  display: flex;
-  justify-content: center;
-  gap: 3rem;
-  align-items: center;
+/* Developer Note */
+
+.payment-developer-note {
+  max-width: 1150px;
+  margin: 22px auto 0;
+  padding: 20px 24px;
+  background: #fff8f2;
+  border: 1px solid #ffd9bf;
+  border-radius: 11px;
 }
 
-.rating {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.5rem;
+.payment-note-heading {
+  color: #ed7414;
+  font-size: 17px;
+  font-weight: 750;
+  margin-bottom: 10px;
 }
 
-.rating-score {
-  font-size: 2rem;
-  font-weight: 800;
-  color: #1a1a1a;
+.payment-developer-note p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #333;
+  margin: 5px 0;
 }
 
-.rating-platform {
-  font-size: 0.9rem;
-  color: #1a1a1a;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-}
+/* Mobile */
 
-@media (max-width: 768px) {
-  .payments {
-    padding: 80px 0;
+@media (max-width: 600px) {
+  .payment-flow {
+    padding: 35px 16px;
   }
-  
-  .payments-container {
-    padding: 0 1rem;
+
+  .payment-flow-header h1 {
+    font-size: 27px;
   }
-  
-  /* Policy Sections Mobile */
-  .policy-section {
-    margin-bottom: 0px;
+
+  .payment-flow-header p {
+    font-size: 13px;
+    line-height: 1.6;
   }
-  
-  .policy-header {
-    margin-bottom: 40px;
+
+  .payment-timeline {
+    padding-left: 0;
   }
-  
-  .policy-title {
-    font-size: 2.2rem;
+
+  .payment-timeline::before {
+    left: 18px;
   }
-  
-  .policy-subtitle {
-    font-size: 1rem;
+
+  .payment-timeline-item {
+    gap: 13px;
+    align-items: flex-start;
+    margin-bottom: 14px;
   }
-  
-  .policy-grid {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
+
+  .payment-number {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    font-size: 16px;
   }
-  
-  .policy-image-container {
-    height: 160px;
+
+  .payment-step-card {
+    padding: 15px;
   }
-  
-  .policy-content {
-    padding: 1.2rem;
+
+  .payment-step-card h3 {
+    font-size: 14px;
   }
-  
-  .policy-card-title {
-    font-size: 1.1rem;
+
+  .payment-step-card p {
+    font-size: 12px;
   }
-  
-  .policy-card-description {
-    font-size: 0.9rem;
+
+  .payment-developer-note {
+    padding: 16px;
   }
-  
-  .policy-icon {
-    width: 45px;
-    height: 45px;
-    font-size: 1.2rem;
-  }
-  
-  .refund-section {
-    padding: 40px 0;
-    margin: 20px 0;
-  }
-  
-  .refund-grid {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-  }
-  
-  .refund-box {
-    padding: 1.2rem;
-  }
-  
-  .refund-icon {
-    width: 50px;
-    height: 50px;
-    font-size: 1.5rem;
-  }
-  
-  .refund-title {
-    font-size: 1rem;
-  }
-  
-  .refund-description {
-    font-size: 0.85rem;
-  }
-  
-  /* CTA Section Mobile */
-  .cta-title {
-    font-size: 2rem;
-  }
-  
-  .payments-cta {
-    padding: 3rem 1.5rem;
-  }
-  
-  .ratings {
-    gap: 2rem;
-  }
-  
-  .rating-score {
-    font-size: 1.5rem;
+
+  .payment-developer-note p {
+    font-size: 12px;
   }
 }

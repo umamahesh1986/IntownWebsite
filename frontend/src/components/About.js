@@ -419,3 +419,5 @@ const FounderWord = ({
 };
 
 export default About;
+
+

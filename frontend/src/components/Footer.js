@@ -129,6 +129,10 @@ const Footer = () => {
           name: "Terms & Conditions",
           path: "/terms",
         },
+         {
+          name: "Payments",
+          path: "/Payments",
+        },
         {
           name: "MerchantTerms",
           path: "/MerchantTerms",
@@ -254,6 +258,12 @@ const Footer = () => {
               onClick={handleFooterLinkClick}
             >
               Terms
+            </Link>
+             <Link
+              to="/payments"
+              onClick={handleFooterLinkClick}
+            >
+              Payments
             </Link>
 
             <Link

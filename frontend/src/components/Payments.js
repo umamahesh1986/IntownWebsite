@@ -1,215 +1,110 @@
+
 import React from 'react';
-import { motion } from 'framer-motion';
 import './Payments.css';
 
-const Payments = () => {
-  const validityFeatures = [
-    {
-      title: '12 Month Validity',
-      description: 'Your INtown membership is valid for 12 months from the date of activation.',
-      icon: '📅',
-      color: '#ff6b35',
-      image: '/images/instant-save.jpg'
-    },
-    {
-      title: 'Unlimited Usage',
-      description: 'Membership can be used unlimited times during this period across all partner stores.',
-      icon: '♾️',
-      color: '#ff8c42',
-      image: '/images/unlimited_use.jpg'
-    },
-    {
-      title: 'Smart Notifications',
-      description: 'Notifications and reminders for renewal will be sent via the app, email, or SMS.',
-      icon: '🔔',
-      color: '#ff8c42',
-      image: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&h=300&fit=crop'
-    }
-  ];
+const steps = [
+  {
+    title: 'Select Product or Service',
+    description:
+      'Customer selects a product or service from a participating merchant.',
+  },
+  {
+    title: 'View Bill Amount & Merchant Offer',
+    description:
+      'The applicable bill amount and merchant offer are displayed.',
+  },
+  {
+    title: 'Proceed to Checkout',
+    description:
+      'Customer proceeds to checkout.',
+  },
+  {
+    title: 'Select Payment Method',
+    description:
+      'Customer selects an available payment method.',
+  },
+  {
+    title: 'Pay through Paytm Payment Gateway',
+    description:
+      'Payment is processed through the integrated Paytm Payment Gateway.',
+  },
+  {
+    title: 'Payment Confirmation',
+    description:
+      'Payment confirmation is generated for the customer.',
+  },
+  {
+    title: 'Merchant Receives Order / Booking Information',
+    description:
+      'The merchant receives the relevant order or booking information.',
+  },
+  {
+    title: 'Merchant Fulfilment',
+    description:
+      'The merchant fulfils the order or service.',
+  },
+  {
+    title: 'Settlement & Offer Accounting',
+    description:
+      'Merchant settlement and applicable offer accounting are completed according to the approved arrangement.',
+  },
+];
 
-  const refundFeatures = [
-    {
-      title: 'Non-Refundable',
-      description: 'Membership fees are non-refundable once activated.',
-      icon: '❌',
-      color: '#e74c3c'
-    },
-    {
-      title: 'Technical Errors',
-      description: 'Refunds will only be considered if the membership was not activated due to a technical error.',
-      icon: '🔧',
-      color: '#f39c12'
-    },
-    {
-      title: 'Duplicate Charges',
-      description: 'Refunds will be considered if there was a duplicate charge during payment.',
-      icon: '▭',
-      color: '#e74c3c'
-    },
-    {
-      title: '7-10 Day Processing',
-      description: 'In such cases, refunds will be processed within 7–10 business days after verification.',
-      icon: '⏰',
-      color: '#f39c12'
-    },
-    {
-      title: 'Non-Transferable',
-      description: 'Memberships cannot be transferred or exchanged.',
-      icon: '🚫',
-      color: '#e74c3c'
-    },
-    {
-      title: 'Misuse Policy',
-      description: 'INtown reserves the right to suspend or revoke memberships if misuse or fraudulent activity is detected.',
-      icon: '🛡️',
-      color: '#f39c12'
-    }
-  ];
-
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.1
-      }
-    }
-  };
-
-  const itemVariants = {
-    hidden: { opacity: 0, y: 30 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: 0.6
-      }
-    }
-  };
-
+const PaymentFlow = () => {
   return (
-    <section id="payments" className="payments">
-      <div className="payments-container">
-        {/* Validity Section */}
-        <motion.div 
-          className="policy-section validity-section"
-          initial={{ opacity: 0, y: 50 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-        >
-          <div className="policy-header">
-            <h2 className="policy-title">
-              Validity
-            </h2>
-            <p className="policy-subtitle">
-              Your INtown membership terms and conditions for a seamless experience.
-            </p>
-          </div>
+    <main className="payment-flow">
 
-          <motion.div 
-            className="policy-grid"
-            variants={containerVariants}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-          >
-            {validityFeatures.map((feature, index) => (
-              <motion.div 
-                key={index}
-                className="policy-card"
-                variants={itemVariants}
-                whileHover={{ 
-                  scale: 1.05,
-                  transition: { duration: 0.3 }
-                }}
-              >
-                <div className="policy-image-container">
-                  <img src={feature.image} alt={feature.title} className="policy-image" />
-                  <div className="policy-icon" style={{ backgroundColor: feature.color }}>
-                    {feature.icon}
-                  </div>
-                </div>
-                
-                <div className="policy-content">
-                  <h3 className="policy-card-title">{feature.title}</h3>
-                  <p className="policy-card-description">{feature.description}</p>
-                </div>
-              </motion.div>
-            ))}
-          </motion.div>
-        </motion.div>
+      <section className="payment-flow-header">
+        <h1>
+          How <span>Payments</span> Work
+        </h1>
+        <p>
+          Here's how a customer payment is processed on INtown platform.
+        </p>
+        <div className="payment-heading-line"></div>
+      </section>
 
-        {/* Refund Policy Section */}
-        <motion.div 
-          className="policy-section refund-section"
-          initial={{ opacity: 0, y: 50 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          viewport={{ once: true }}
-        >
-          <div className="policy-header">
-            <h2 className="policy-title">
-              Refund Policy
-            </h2>
-            <p className="policy-subtitle">
-              Clear and transparent refund terms to ensure your peace of mind.
-            </p>
-          </div>
+      <section className="payment-timeline">
 
-          <motion.div 
-            className="refund-grid"
-            variants={containerVariants}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-          >
-            {refundFeatures.map((feature, index) => (
-              <motion.div 
-                key={index}
-                className="refund-box"
-                variants={itemVariants}
-                whileHover={{ 
-                  scale: 1.05,
-                  transition: { duration: 0.3 }
-                }}
-              >
-                <div className="refund-icon" style={{ backgroundColor: feature.color }}>
-                  {feature.icon}
-                </div>
-                <h3 className="refund-title">{feature.title}</h3>
-                <p className="refund-description">{feature.description}</p>
-              </motion.div>
-            ))}
-          </motion.div>
-        </motion.div>
+        {steps.map((step, index) => (
+          <div className="payment-timeline-item" key={index}>
 
-        {/* Trust Section */}
-        <motion.div 
-          className="payments-cta"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.4 }}
-          viewport={{ once: true }}
-        >
-          <div className="cta-content">
-            <h3 className="cta-title">Trusted by 10,000+ Members</h3>
-            <p className="cta-subtitle">Transparent policies, reliable service</p>
-            <div className="ratings">
-              <div className="rating">
-                <span className="rating-score">4.8/5</span>
-                <span className="rating-platform">APP STORE</span>
-              </div>
-              <div className="rating">
-                <span className="rating-score">4.8/5</span>
-                <span className="rating-platform">PLAY STORE</span>
-              </div>
+            <div className="payment-number">
+              {index + 1}
             </div>
+
+            <div className="payment-step-card">
+              <h3>{step.title}</h3>
+              <p>{step.description}</p>
+            </div>
+
           </div>
-        </motion.div>
-      </div>
-    </section>
+        ))}
+
+      </section>
+
+      <section className="payment-developer-note">
+
+        <div className="payment-note-heading">
+          Developer Note
+        </div>
+
+        <p>
+          Confirm whether the customer payment is collected by INtown,
+          routed through an approved marketplace/split-settlement
+          arrangement, or handled through another Paytm-approved flow.
+        </p>
+
+        <p>
+          The website must accurately describe the implemented and
+          approved process. Do not imply that a specific settlement
+          method is live until it has been confirmed.
+        </p>
+
+      </section>
+
+    </main>
   );
 };
 
-export default Payments;
+export default PaymentFlow;

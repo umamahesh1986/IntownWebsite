@@ -1,52 +1,563 @@
-.legal-container {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 100px 20px;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  color: #333;
-  line-height: 1.7;
+
+.privacy-page {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #080808;
+  color: #fff;
+  font-family: Inter, Arial, Helvetica, sans-serif;
 }
 
-.legal-container h2 {
-  font-size: 1.3rem;
-  margin-top: 2.2rem;
-  margin-bottom: 0.8rem;
+.privacy-page *,
+.privacy-page *::before,
+.privacy-page *::after {
+  box-sizing: border-box;
+}
+
+.privacy-hero {
+  min-height: 460px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 7%;
+  overflow: hidden;
+  text-align: center;
+  background:
+    radial-gradient(circle at 50% 110%, rgba(245, 130, 32, 0.15), transparent 45%),
+    linear-gradient(135deg, #080808, #171717 55%, #090909);
+}
+
+.privacy-hero-glow {
+  position: absolute;
+  width: 430px;
+  height: 430px;
+  border-radius: 50%;
+  background: rgba(245, 130, 32, 0.09);
+  filter: blur(100px);
+  animation: privacyGlow 7s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes privacyGlow {
+  from {
+    transform: scale(0.85);
+    opacity: 0.4;
+  }
+
+  to {
+    transform: scale(1.2);
+    opacity: 0.85;
+  }
+}
+
+.privacy-hero-content {
+  max-width: 850px;
+  position: relative;
+  z-index: 1;
+}
+
+.privacy-eyebrow,
+.privacy-section-label {
+  display: inline-block;
+  color: #f58220;
+  font-size: 11px;
   font-weight: 700;
-  color: #1a1a1a;
+  letter-spacing: 3px;
+  text-transform: uppercase;
 }
 
-.legal-container p {
-  font-size: 0.95rem;
-  margin-bottom: 1rem;
+.privacy-hero h1 {
+  margin: 24px 0;
+  font-size: clamp(40px, 6vw, 68px);
+  line-height: 1.12;
+  font-weight: 750;
+  letter-spacing: -2px;
 }
 
-.legal-container ul {
-  margin-left: 1.2rem;
-  margin-bottom: 1.2rem;
+.privacy-hero h1 span {
+  color: #f58220;
 }
 
-.legal-container li {
-  font-size: 0.95rem;
-  margin-bottom: 0.4rem;
+.privacy-hero-content > p {
+  max-width: 680px;
+  margin: auto;
+  color: #b8b8b8;
+  font-size: 15px;
+  line-height: 1.9;
 }
 
-.contact-box {
-  background: #f9f9f9;
-  padding: 15px;
-  border-radius: 8px;
-  border: 1px solid #eee;
-  margin-top: 1rem;
+.privacy-hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 32px;
+  padding: 14px 23px;
+  border: 1px solid rgba(245, 130, 32, 0.55);
+  border-radius: 40px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.3s ease;
 }
 
-.legal-note {
-  margin-top: 20px;
-  font-size: 0.85rem;
-  color: #666;
+.privacy-hero-link span {
+  color: #f58220;
+  font-size: 18px;
 }
 
-/* Mobile */
-@media (max-width: 768px) {
-  .legal-container {
-    padding: 70px 15px;
+.privacy-hero-link:hover {
+  background: #f58220;
+  color: #080808;
+  border-color: #f58220;
+  transform: translateY(-3px);
+}
+
+.privacy-hero-link:hover span {
+  color: #080808;
+}
+
+.privacy-intro {
+  padding: 100px 8%;
+  background: #101010;
+}
+
+.privacy-intro-content {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+}
+
+.privacy-intro h2 {
+  margin: 22px 0;
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.25;
+  letter-spacing: -1px;
+}
+
+.privacy-intro h2 span {
+  color: #f58220;
+}
+
+.privacy-intro-content > p {
+  max-width: 760px;
+  margin: 0 auto 12px;
+  color: #aaa;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.privacy-effective-date {
+  display: inline-block;
+  margin-top: 22px;
+  color: #888;
+  font-size: 12px;
+}
+
+.privacy-details-section {
+  padding: 100px 7%;
+  background: #080808;
+  scroll-margin-top: 80px;
+}
+
+.privacy-section-heading {
+  max-width: 750px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.privacy-section-heading h2 {
+  margin: 18px 0 14px;
+  font-size: clamp(30px, 4vw, 44px);
+  letter-spacing: -1px;
+}
+
+.privacy-section-heading > p {
+  color: #999;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.privacy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.privacy-card {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  padding: 34px;
+  border: 1px solid #292929;
+  border-radius: 17px;
+  background: linear-gradient(145deg, #171717, #101010);
+  transition:
+    transform 0.4s ease,
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.privacy-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(245, 130, 32, 0.65);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+}
+
+.privacy-card-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #f58220,
+    #fff,
+    transparent
+  );
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.7s ease;
+}
+
+.privacy-card:hover .privacy-card-line {
+  transform: scaleX(1);
+}
+
+.privacy-card-content h3 {
+  margin: 0 0 18px;
+  color: #fff;
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.45;
+}
+
+.privacy-card-text p {
+  margin: 0 0 14px;
+  color: #aaa;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.privacy-card-text p:last-child {
+  margin-bottom: 0;
+}
+
+.privacy-card-text ul {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin: 15px 0;
+  padding-left: 20px;
+}
+
+.privacy-card-text li {
+  padding-left: 3px;
+  color: #aaa;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.privacy-card-text li::marker {
+  color: #f58220;
+}
+
+.privacy-contact-section {
+  padding: 100px 7%;
+  background: #101010;
+  scroll-margin-top: 80px;
+}
+
+.privacy-contact-content {
+  max-width: 1050px;
+  margin: auto;
+  text-align: center;
+}
+
+.privacy-contact-content > h2 {
+  margin: 20px 0;
+  font-size: clamp(32px, 4vw, 45px);
+}
+
+.privacy-contact-content > h2 span {
+  color: #f58220;
+}
+
+.privacy-contact-content > p {
+  max-width: 720px;
+  margin: 0 auto 40px;
+  color: #aaa;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.privacy-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  text-align: left;
+}
+
+.privacy-contact-item {
+  min-width: 0;
+  padding: 27px;
+  border: 1px solid #303030;
+  border-radius: 14px;
+  background: #171717;
+  transition: 0.35s ease;
+}
+
+.privacy-contact-item:hover {
+  transform: translateY(-4px);
+  border-color: #f58220;
+}
+
+.privacy-contact-item span,
+.privacy-grievance-contact > span {
+  display: block;
+  margin-bottom: 13px;
+  color: #f58220;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.privacy-contact-item h3 {
+  margin: 0;
+  color: #fff;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.privacy-contact-item a {
+  color: #fff;
+  font-size: 16px;
+  line-height: 1.6;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color 0.3s ease;
+}
+
+.privacy-contact-item a:hover {
+  color: #f58220;
+}
+
+.privacy-grievance-section {
+  padding: 100px 7%;
+  background: #080808;
+  scroll-margin-top: 80px;
+}
+
+.privacy-grievance-card {
+  max-width: 1050px;
+  margin: auto;
+  padding: 55px;
+  border: 1px solid #303030;
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(245, 130, 32, 0.12), transparent 60%),
+    #141414;
+  text-align: center;
+}
+
+.privacy-grievance-card > h2 {
+  margin: 20px 0;
+  font-size: clamp(30px, 4vw, 43px);
+}
+
+.privacy-grievance-card > p {
+  max-width: 780px;
+  margin: 0 auto 35px;
+  color: #aaa;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.privacy-grievance-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  text-align: left;
+}
+
+.privacy-grievance-steps > div {
+  padding: 25px;
+  border: 1px solid #303030;
+  border-radius: 13px;
+  background: #191919;
+}
+
+.privacy-grievance-steps h3 {
+  margin: 0 0 13px;
+  color: #f58220;
+  font-size: 16px;
+}
+
+.privacy-grievance-steps p {
+  margin: 0;
+  color: #aaa;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.privacy-grievance-contact {
+  margin-top: 35px;
+  padding-top: 30px;
+  border-top: 1px solid #303030;
+}
+
+.privacy-grievance-contact a {
+  color: #f58220;
+  font-size: 18px;
+  font-weight: 650;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.privacy-grievance-contact > p {
+  margin: 15px 0 0;
+  color: #888;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.privacy-final-note {
+  padding: 25px 7%;
+  border-top: 1px solid #242424;
+  background: #080808;
+  text-align: center;
+}
+
+.privacy-final-note p {
+  max-width: 900px;
+  margin: auto;
+  color: #777;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .privacy-hero {
+    min-height: 410px;
+    padding: 85px 6%;
+  }
+
+  .privacy-intro,
+  .privacy-details-section,
+  .privacy-contact-section,
+  .privacy-grievance-section {
+    padding: 75px 5%;
+  }
+
+  .privacy-card {
+    padding: 28px;
+  }
+
+  .privacy-grievance-card {
+    padding: 40px 28px;
+  }
+
+  .privacy-grievance-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .privacy-hero {
+    min-height: 390px;
+    padding: 75px 22px;
+  }
+
+  .privacy-hero h1 {
+    font-size: 39px;
+    letter-spacing: -1.3px;
+  }
+
+  .privacy-hero-content > p {
+    font-size: 14px;
+  }
+
+  .privacy-eyebrow,
+  .privacy-section-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .privacy-intro,
+  .privacy-details-section,
+  .privacy-contact-section,
+  .privacy-grievance-section {
+    padding: 65px 20px;
+  }
+
+  .privacy-intro h2 {
+    font-size: 30px;
+  }
+
+  .privacy-intro-content > p {
+    font-size: 13px;
+    text-align: left;
+  }
+
+  .privacy-section-heading {
+    margin-bottom: 35px;
+  }
+
+  .privacy-section-heading h2 {
+    font-size: 29px;
+  }
+
+  .privacy-grid,
+  .privacy-contact-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .privacy-card {
+    padding: 26px 22px;
+    border-radius: 14px;
+  }
+
+  .privacy-card-content h3 {
+    font-size: 18px;
+  }
+
+  .privacy-card-text p,
+  .privacy-card-text li {
+    font-size: 13px;
+  }
+
+  .privacy-contact-item {
+    padding: 23px;
+  }
+
+  .privacy-contact-item a {
+    font-size: 14px;
+  }
+
+  .privacy-grievance-card {
+    padding: 38px 20px;
+  }
+
+  .privacy-grievance-steps > div {
+    padding: 22px;
+  }
+
+  .privacy-grievance-contact a {
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .privacy-page *,
+  .privacy-page *::before,
+  .privacy-page *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

@@ -2354,3 +2354,256 @@
     transition-duration: 0.01ms !important;
   }
 }
+/* PAYTM PAYMENT FLOW */
+
+.paytm-flow-section {
+  width: 100%;
+  padding: 110px 6%;
+  background: #ffffff;
+  color: #171717;
+  overflow: hidden;
+}
+
+.paytm-flow-container {
+  max-width: 1350px;
+  margin: auto;
+}
+
+.paytm-flow-heading {
+  max-width: 750px;
+  margin: 0 auto 65px;
+  text-align: center;
+}
+
+.paytm-flow-heading span {
+  color: #f58220;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.paytm-flow-heading h2 {
+  margin: 18px 0;
+  font-size: clamp(34px, 4.5vw, 58px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+  font-weight: 800;
+}
+
+.paytm-heading-line {
+  width: 65px;
+  height: 4px;
+  background: #f58220;
+  border-radius: 10px;
+  margin: 22px auto;
+}
+
+.paytm-flow-heading p {
+  color: #777;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.paytm-flow-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.paytm-flow-card {
+  position: relative;
+  min-height: 275px;
+  padding: 32px 24px;
+  border: 1px solid #ededed;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.045);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.paytm-flow-card:hover {
+  border-color: #f58220;
+  box-shadow: 0 20px 45px rgba(245, 130, 32, 0.12);
+}
+
+.paytm-flow-icon {
+  width: 62px;
+  height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  background: #fff3e8;
+  font-size: 28px;
+  margin-bottom: 28px;
+}
+
+.paytm-flow-card h3 {
+  font-size: 19px;
+  font-weight: 750;
+  color: #171717;
+  margin: 0 0 13px;
+}
+
+.paytm-flow-card p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.paytm-card-line {
+  width: 35px;
+  height: 3px;
+  background: #f58220;
+  border-radius: 10px;
+  margin-top: 25px;
+  transition: width 0.3s ease;
+}
+
+.paytm-flow-card:hover .paytm-card-line {
+  width: 75px;
+}
+
+.paytm-payment-status {
+  max-width: 850px;
+  margin: 55px auto 0;
+  padding: 27px 32px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  background: #171717;
+  border-radius: 20px;
+  color: #fff;
+}
+
+.paytm-status-icon {
+  flex-shrink: 0;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f58220;
+  color: #fff;
+  font-size: 27px;
+  font-weight: 800;
+  border-radius: 50%;
+}
+
+.paytm-payment-status h3 {
+  font-size: 21px;
+  margin: 0 0 8px;
+}
+
+.paytm-payment-status p {
+  color: #c5c5c5;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.paytm-failure-note {
+  text-align: center;
+  max-width: 750px;
+  margin: 25px auto 0;
+  color: #888;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .paytm-flow-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .paytm-flow-card {
+    min-height: 250px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .paytm-flow-section {
+    padding: 75px 20px;
+  }
+
+  .paytm-flow-heading {
+    margin-bottom: 40px;
+  }
+
+  .paytm-flow-heading h2 {
+    font-size: 35px;
+    letter-spacing: -1.2px;
+  }
+
+  .paytm-flow-heading p {
+    font-size: 14px;
+  }
+
+  .paytm-flow-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .paytm-flow-card {
+    min-height: auto;
+    padding: 25px;
+  }
+
+  .paytm-flow-icon {
+    width: 55px;
+    height: 55px;
+    margin-bottom: 20px;
+  }
+
+  .paytm-payment-status {
+    margin-top: 35px;
+    padding: 23px 20px;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .paytm-status-icon {
+    width: 43px;
+    height: 43px;
+    font-size: 22px;
+  }
+
+  .paytm-payment-status h3 {
+    font-size: 18px;
+  }
+
+  .paytm-payment-status p {
+    font-size: 13px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .paytm-flow-section {
+    padding: 65px 15px;
+  }
+
+  .paytm-flow-heading h2 {
+    font-size: 30px;
+  }
+
+  .paytm-flow-card {
+    padding: 22px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .paytm-flow-card,
+  .paytm-card-line {
+    transition: none;
+  }
+}

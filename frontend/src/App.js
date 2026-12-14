@@ -49,6 +49,7 @@ function App() {
            <Route path="/about" element={<About />} />
             <Route path="/contactSection" element={<ContactSection />} />
           <Route path="/privacy" element={<Privacy />} />
+          <Route path="/payments" element={<Payments />} />
           <Route path="/terms" element={<Terms />} />
           <Route path="/refund" element={<Refund />} />
           <Route path="/delete-account" element={<DeleteAccount />} />

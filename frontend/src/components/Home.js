@@ -683,6 +683,105 @@ const Home = () => {
 
       </motion.section>
 
+      <section className="paytm-flow-section">
+  <div className="paytm-flow-container">
+
+    <motion.div
+      className="paytm-flow-heading"
+      initial={{ opacity: 0, y: 35 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.7 }}
+    >
+      <span>SECURE PAYMENT PROCESS</span>
+      <h2>How Paytm Payment Works</h2>
+      <div className="paytm-heading-line" />
+      <p>
+        A simple and secure payment journey for customers
+        through the Paytm Payment Gateway.
+      </p>
+    </motion.div>
+
+    <div className="paytm-flow-grid">
+
+      {[
+        {
+          icon: "🛍️",
+          title: "Choose & Checkout",
+          desc: "Customers browse INtown, select a service or offer and proceed to checkout."
+        },
+        {
+          icon: "💳",
+          title: "Select Paytm",
+          desc: "Customers review the payable amount and continue through the Paytm Payment Gateway."
+        },
+        {
+          icon: "🔐",
+          title: "Secure Payment",
+          desc: "Customers select an available payment method and complete the required authentication."
+        },
+        {
+          icon: "↔️",
+          title: "Payment Verification",
+          desc: "Paytm returns the transaction result to INtown for payment verification."
+        },
+        {
+          icon: "✓",
+          title: "Order Confirmation",
+          desc: "After successful verification, INtown confirms the transaction and displays the payment status."
+        }
+      ].map((step, index) => (
+        <motion.div
+          className="paytm-flow-card"
+          key={step.title}
+          initial={{ opacity: 0, y: 35 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{
+            duration: 0.6,
+            delay: index * 0.12
+          }}
+          whileHover={{ y: -8 }}
+        >
+          <div className="paytm-flow-icon">
+            {step.icon}
+          </div>
+
+          <h3>{step.title}</h3>
+          <p>{step.desc}</p>
+
+          <div className="paytm-card-line" />
+        </motion.div>
+      ))}
+
+    </div>
+
+    <motion.div
+      className="paytm-payment-status"
+      initial={{ opacity: 0, y: 25 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.7 }}
+    >
+      <div className="paytm-status-icon">✓</div>
+
+      <div>
+        <h3>Payment Successful</h3>
+        <p>
+          Once the payment is successfully verified, the customer
+          receives the transaction confirmation.
+        </p>
+      </div>
+    </motion.div>
+
+    <p className="paytm-failure-note">
+      If a payment fails or is cancelled, the appropriate payment
+      status is displayed and the customer may retry where applicable.
+    </p>
+
+  </div>
+</section>
+
 
       {/* =====================================================
           SECTION 5 - ONE LOCAL COMMERCE ECOSYSTEM
