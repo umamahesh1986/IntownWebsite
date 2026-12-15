@@ -1,6 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import './Payments.css';
+import Header from "./Header";
+import Footer from "./Footer";
 
 const Payments = () => {
   const validityFeatures = [
@@ -137,6 +139,7 @@ const Payments = () => {
 
   return (
     <section id="payments" className="payments">
+       <Header />
       <div className="payments-container">
 
         {/* Validity Section */}
@@ -349,7 +352,9 @@ const Payments = () => {
         </motion.div>
 
       </div>
+      <Footer />
     </section>
+       
   );
 };
 
