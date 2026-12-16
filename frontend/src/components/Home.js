@@ -228,6 +228,13 @@ const Home = () => {
                 Explore INtown
                 <span>↗</span>
               </a>
+              <a
+  href="/PaytmWorkes"
+  className="home-hero-btn home-hero-btn-secondary"
+>
+  Paytm Works
+  <span>↗</span>
+</a>
 
             </motion.div>
 

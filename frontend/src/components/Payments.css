@@ -1,405 +1,583 @@
+
+/* ================================
+   PAYMENTS PAGE
+================================ */
+
 .payments {
-  padding: 120px 0;
+  width: 100%;
+  min-height: 100vh;
   background: #ffffff;
-  position: relative;
-  display: none;
+  color: #252525;
+  font-family: 'Inter', Arial, Helvetica, sans-serif;
+  overflow: hidden;
 }
 
-.payments::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: radial-gradient(circle at 50% 50%, rgba(255, 107, 53, 0.05) 0%, transparent 50%);
-  pointer-events: none;
+.payments *,
+.payments *::before,
+.payments *::after {
+  box-sizing: border-box;
 }
 
 .payments-container {
-  max-width: 1200px;
+  width: 100%;
+  max-width: 1320px;
   margin: 0 auto;
-  padding: 0 2rem;
-  position: relative;
-  z-index: 1;
+  padding: 75px 35px 90px;
 }
 
-/* Policy Sections */
+/* ================================
+   COMMON SECTION
+================================ */
+
 .policy-section {
-  margin-bottom: 0px;
+  margin-bottom: 100px;
 }
 
 .policy-header {
   text-align: center;
-  margin-bottom: 60px;
+  max-width: 720px;
+  margin: 0 auto 48px;
 }
 
 .policy-title {
-  font-size: 3rem;
-  font-weight: 900;
-  line-height: 1.1;
-  color: #1a1a1a;
-  margin-bottom: 1rem;
-  letter-spacing: -0.02em;
+  font-size: 38px;
+  font-weight: 800;
+  color: #222222;
+  margin: 0 0 14px;
+  letter-spacing: -1px;
+}
+
+.policy-title::after {
+  content: '';
+  display: block;
+  width: 65px;
+  height: 4px;
+  background: #f58220;
+  border-radius: 10px;
+  margin: 18px auto 0;
 }
 
 .policy-subtitle {
-  font-size: 1.2rem;
-  color: #666;
-  line-height: 1.6;
-  max-width: 600px;
-  margin: 0 auto;
-  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #777777;
+  margin: 0;
 }
+
+/* ================================
+   VALIDITY CARDS
+================================ */
 
 .policy-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 2rem;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
 }
 
 .policy-card {
   background: #ffffff;
-  border-radius: 20px;
-  border: 1px solid rgba(255, 107, 53, 0.1);
-  transition: all 0.3s ease;
-  cursor: pointer;
-  position: relative;
+  border: 1px solid #eeeeee;
+  border-radius: 18px;
   overflow: hidden;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-}
-
-.policy-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: linear-gradient(135deg, rgba(255, 107, 53, 0.02), rgba(255, 140, 66, 0.02));
-  opacity: 0;
-  transition: opacity 0.3s ease;
-}
-
-.policy-card:hover::before {
-  opacity: 1;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.045);
+  transition: box-shadow 0.35s ease, border-color 0.35s ease;
 }
 
 .policy-card:hover {
-  border-color: rgba(255, 107, 53, 0.3);
-  box-shadow: 0 15px 50px rgba(255, 107, 53, 0.15);
-  transform: translateY(-8px);
+  box-shadow: 0 18px 45px rgba(245, 130, 32, 0.13);
+  border-color: #ffd5b0;
 }
 
 .policy-image-container {
+  height: 215px;
   position: relative;
-  height: 180px;
   overflow: hidden;
-  border-radius: 20px 20px 0 0;
+  background: #fff4eb;
 }
 
 .policy-image {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.3s ease;
+  transition: transform 0.6s ease;
 }
 
 .policy-card:hover .policy-image {
-  transform: scale(1.05);
+  transform: scale(1.07);
 }
 
 .policy-icon {
   position: absolute;
-  top: 15px;
-  right: 15px;
-  width: 50px;
-  height: 50px;
-  border-radius: 12px;
+  bottom: -20px;
+  left: 25px;
+  width: 55px;
+  height: 55px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.5rem;
-  color: white !important;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-  z-index: 2;
+  font-size: 24px;
+  border-radius: 15px;
+  color: #ffffff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.16);
+  border: 3px solid #ffffff;
 }
 
 .policy-content {
-  padding: 1.5rem;
+  padding: 35px 25px 27px;
 }
 
 .policy-card-title {
-  font-size: 1.2rem;
-  font-weight: 800;
-  color: #1a1a1a;
-  margin-bottom: 0.8rem;
-  line-height: 1.2;
+  font-size: 19px;
+  font-weight: 750;
+  color: #292929;
+  margin: 0 0 12px;
 }
 
 .policy-card-description {
-  font-size: 0.95rem;
-  color: #666;
-  line-height: 1.5;
-  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #777777;
+  margin: 0;
 }
 
-/* Validity Section Specific Styling */
-.validity-section .policy-title {
-  background: linear-gradient(135deg, #ff6b35, #ff8c42);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
+/* ================================
+   REFUND POLICY
+================================ */
 
-.validity-section .policy-card:hover {
-  border-color: rgba(255, 107, 53, 0.4);
-  box-shadow: 0 15px 50px rgba(255, 107, 53, 0.2);
-}
-
-/* Refund Section Specific Styling */
 .refund-section {
-  background: linear-gradient(135deg, rgba(231, 76, 60, 0.02), rgba(243, 156, 18, 0.02));
-  padding: 60px 0;
-  border-radius: 30px;
-  margin: 40px 0;
-  display: none;
+  padding: 65px 45px 70px;
+  background: #fff9f4;
+  border-radius: 25px;
+  border: 1px solid #ffeadb;
 }
 
-.refund-section .policy-title {
-  background: linear-gradient(135deg, #e74c3c, #f39c12);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.refund-section .policy-card:hover {
-  border-color: rgba(231, 76, 60, 0.3);
-  box-shadow: 0 15px 50px rgba(231, 76, 60, 0.15);
-}
-
-/* Refund Boxes Styling */
 .refund-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
 }
 
 .refund-box {
-  background: #ffffff;
-  padding: 1.5rem;
-  border-radius: 15px;
-  text-align: center;
-  border: 1px solid rgba(231, 76, 60, 0.1);
-  transition: all 0.3s ease;
-  cursor: pointer;
   position: relative;
-  overflow: hidden;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  background: #ffffff;
+  border: 1px solid #f0e9e3;
+  border-radius: 17px;
+  padding: 30px 25px;
+  min-height: 205px;
+  transition: all 0.35s ease;
 }
 
-.refund-box::before {
+.refund-box:hover {
+  transform: translateY(-6px);
+  border-color: #ffc18e;
+  box-shadow: 0 14px 35px rgba(245, 130, 32, 0.10);
+}
+
+.refund-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 21px;
+  border-radius: 13px;
+  margin-bottom: 20px;
+}
+
+.refund-title {
+  font-size: 17px;
+  font-weight: 750;
+  color: #292929;
+  margin: 0 0 10px;
+}
+
+.refund-description {
+  font-size: 13.5px;
+  line-height: 1.8;
+  color: #777777;
+  margin: 0;
+}
+
+/* ================================
+   PAYMENT POLICY HEADER
+================================ */
+
+.payment-policy-section {
+  margin-bottom: 95px;
+}
+
+.payment-policy-header {
+  text-align: center;
+  max-width: 820px;
+  margin: 0 auto 50px;
+}
+
+.payment-policy-label {
+  display: inline-block;
+  background: #fff0e4;
+  color: #e66c0b;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  padding: 10px 20px;
+  border-radius: 30px;
+  margin-bottom: 20px;
+}
+
+.payment-policy-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #222222;
+  letter-spacing: -1px;
+  margin: 0 0 18px;
+}
+
+.payment-policy-title::after {
+  content: '';
+  display: block;
+  width: 65px;
+  height: 4px;
+  border-radius: 10px;
+  background: #f58220;
+  margin: 20px auto 0;
+}
+
+.payment-policy-subtitle {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #777777;
+  margin: 0;
+}
+
+/* ================================
+   PAYMENT POLICY CARDS
+================================ */
+
+.payment-policy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 23px;
+}
+
+.payment-policy-card {
+  position: relative;
+  padding: 30px 27px;
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 18px;
+  min-height: 245px;
+  overflow: hidden;
+  box-shadow: 0 7px 25px rgba(0, 0, 0, 0.035);
+  transition: box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.payment-policy-card::before {
   content: '';
   position: absolute;
   top: 0;
   left: 0;
-  right: 0;
-  bottom: 0;
-  background: linear-gradient(135deg, rgba(231, 76, 60, 0.02), rgba(243, 156, 18, 0.02));
-  opacity: 0;
-  transition: opacity 0.3s ease;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #f58220, #ffb36e);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s ease;
 }
 
-.refund-box:hover::before {
-  opacity: 1;
+.payment-policy-card:hover::before {
+  transform: scaleX(1);
 }
 
-.refund-box:hover {
-  border-color: rgba(231, 76, 60, 0.3);
-  box-shadow: 0 8px 25px rgba(231, 76, 60, 0.15);
-  transform: translateY(-5px);
+.payment-policy-card:hover {
+  border-color: #ffd7b7;
+  box-shadow: 0 15px 38px rgba(245, 130, 32, 0.10);
 }
 
-.refund-icon {
-  width: 60px;
-  height: 60px;
-  border-radius: 15px;
+.payment-policy-icon {
+  width: 52px;
+  height: 52px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.8rem;
-  margin: 0 auto 1rem;
-  color: white;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  background: #fff1e5;
+  color: #f58220;
+  font-size: 23px;
+  border-radius: 15px;
+  margin-bottom: 23px;
 }
 
-.refund-title {
-  font-size: 1.1rem;
-  font-weight: 700;
-  color: #1a1a1a;
-  margin-bottom: 0.8rem;
-  line-height: 1.3;
-}
-
-.refund-description {
-  font-size: 0.9rem;
-  color: #666;
+.payment-policy-card h3 {
+  font-size: 17px;
+  font-weight: 750;
   line-height: 1.5;
-  font-weight: 400;
+  color: #292929;
+  margin: 0 0 12px;
 }
+
+.payment-policy-card p {
+  font-size: 13.5px;
+  line-height: 1.85;
+  color: #777777;
+  margin: 0;
+}
+
+/* ================================
+   SETTLEMENT NOTICE
+================================ */
+
+.settlement-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  margin-top: 35px;
+  padding: 30px 32px;
+  background: linear-gradient(110deg, #fff5ec, #fffaf6);
+  border: 1px solid #ffdfc5;
+  border-left: 5px solid #f58220;
+  border-radius: 16px;
+}
+
+.settlement-notice-icon {
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f58220;
+  color: #ffffff;
+  border-radius: 13px;
+  font-size: 21px;
+}
+
+.settlement-notice-content h3 {
+  font-size: 18px;
+  font-weight: 750;
+  color: #292929;
+  margin: 0 0 12px;
+}
+
+.settlement-notice-content p {
+  font-size: 13.5px;
+  line-height: 1.9;
+  color: #6f6259;
+  margin: 0;
+}
+
+/* ================================
+   TRUST / CTA SECTION
+================================ */
 
 .payments-cta {
+  position: relative;
+  overflow: hidden;
+  padding: 65px 30px;
   text-align: center;
-  background: linear-gradient(135deg, #ff6b35, #ff8c42);
-  padding: 4rem 2rem;
-  border-radius: 30px;
-  border: 1px solid rgba(255, 107, 53, 0.1);
-  display: none;
+  border-radius: 25px;
+  background: linear-gradient(120deg, #f58220, #ff9b45);
+  color: #ffffff;
+}
+
+.payments-cta::before,
+.payments-cta::after {
+  content: '';
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.payments-cta::before {
+  width: 300px;
+  height: 300px;
+  top: -180px;
+  left: -80px;
+}
+
+.payments-cta::after {
+  width: 350px;
+  height: 350px;
+  bottom: -230px;
+  right: -70px;
 }
 
 .cta-content {
-  max-width: 600px;
-  margin: 0 auto;
+  position: relative;
+  z-index: 1;
 }
 
 .cta-title {
-  font-size: 2.5rem;
+  font-size: 30px;
   font-weight: 800;
-  color: #1a1a1a;
-  margin-bottom: 0.5rem;
-  line-height: 1.2;
+  margin: 0 0 12px;
+  color: #ffffff;
 }
 
 .cta-subtitle {
-  font-size: 1.1rem;
-  color: #1a1a1a;
-  line-height: 1.6;
-  margin-bottom: 2rem;
-  font-weight: 400;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 0 35px;
 }
 
 .ratings {
   display: flex;
-  justify-content: center;
-  gap: 3rem;
   align-items: center;
+  justify-content: center;
+  gap: 18px;
 }
 
 .rating {
+  min-width: 155px;
+  padding: 18px 25px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.13);
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 0.5rem;
+  gap: 7px;
 }
 
 .rating-score {
-  font-size: 2rem;
+  font-size: 25px;
   font-weight: 800;
-  color: #1a1a1a;
+  color: #ffffff;
 }
 
 .rating-platform {
-  font-size: 0.9rem;
-  color: #1a1a1a;
-  font-weight: 600;
-  letter-spacing: 0.1em;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 1024px) {
+  .payments-container {
+    padding: 60px 25px 75px;
+  }
+
+  .policy-grid,
+  .refund-grid,
+  .payment-policy-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .refund-section {
+    padding: 50px 30px;
+  }
 }
 
 @media (max-width: 768px) {
-  .payments {
-    padding: 80px 0;
-  }
-  
   .payments-container {
-    padding: 0 1rem;
+    padding: 45px 18px 60px;
   }
-  
-  /* Policy Sections Mobile */
+
   .policy-section {
-    margin-bottom: 0px;
+    margin-bottom: 65px;
   }
-  
+
   .policy-header {
-    margin-bottom: 40px;
+    margin-bottom: 32px;
   }
-  
-  .policy-title {
-    font-size: 2.2rem;
+
+  .policy-title,
+  .payment-policy-title {
+    font-size: 29px;
   }
-  
-  .policy-subtitle {
-    font-size: 1rem;
-  }
-  
-  .policy-grid {
+
+  .policy-grid,
+  .refund-grid,
+  .payment-policy-grid {
     grid-template-columns: 1fr;
-    gap: 1.5rem;
+    gap: 20px;
   }
-  
+
   .policy-image-container {
-    height: 160px;
+    height: 210px;
   }
-  
-  .policy-content {
-    padding: 1.2rem;
-  }
-  
-  .policy-card-title {
-    font-size: 1.1rem;
-  }
-  
-  .policy-card-description {
-    font-size: 0.9rem;
-  }
-  
-  .policy-icon {
-    width: 45px;
-    height: 45px;
-    font-size: 1.2rem;
-  }
-  
+
   .refund-section {
-    padding: 40px 0;
-    margin: 20px 0;
+    padding: 40px 20px;
+    border-radius: 20px;
   }
-  
-  .refund-grid {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-  }
-  
+
   .refund-box {
-    padding: 1.2rem;
+    min-height: auto;
   }
-  
-  .refund-icon {
-    width: 50px;
-    height: 50px;
-    font-size: 1.5rem;
+
+  .payment-policy-section {
+    margin-bottom: 65px;
   }
-  
-  .refund-title {
-    font-size: 1rem;
+
+  .payment-policy-card {
+    min-height: auto;
+    padding: 27px 23px;
   }
-  
-  .refund-description {
-    font-size: 0.85rem;
+
+  .settlement-notice {
+    padding: 23px 20px;
+    gap: 15px;
   }
-  
-  /* CTA Section Mobile */
-  .cta-title {
-    font-size: 2rem;
+
+  .settlement-notice-content h3 {
+    font-size: 16px;
   }
-  
+
   .payments-cta {
-    padding: 3rem 1.5rem;
+    padding: 50px 20px;
   }
-  
+
+  .cta-title {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .payments-container {
+    padding: 35px 14px 45px;
+  }
+
+  .policy-title,
+  .payment-policy-title {
+    font-size: 26px;
+  }
+
+  .policy-subtitle,
+  .payment-policy-subtitle {
+    font-size: 13.5px;
+  }
+
+  .policy-content {
+    padding: 32px 20px 24px;
+  }
+
+  .refund-section {
+    padding: 35px 15px;
+  }
+
+  .payment-policy-card {
+    padding: 23px 20px;
+  }
+
+  .settlement-notice {
+    flex-direction: column;
+  }
+
   .ratings {
-    gap: 2rem;
+    flex-direction: column;
+    gap: 12px;
   }
-  
-  .rating-score {
-    font-size: 1.5rem;
+
+  .rating {
+    width: 100%;
+    max-width: 220px;
+  }
+
+  .cta-title {
+    font-size: 22px;
   }
 }

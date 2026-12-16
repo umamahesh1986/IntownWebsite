@@ -1090,3 +1090,382 @@
     transition: none;
   }
 }
+
+/* MERCHANT OFFER AND CASHBACK MODEL */
+
+.merchant-offer-model {
+  width: 100%;
+  padding: 125px clamp(24px, 6vw, 100px);
+  background: linear-gradient(135deg, #fff8f2 0%, #ffffff 55%, #fffaf6 100%);
+}
+
+.merchant-offer-content {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: stretch;
+  gap: 28px;
+}
+
+.merchant-offer-allocation {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.merchant-offer-card {
+  padding: 32px;
+  border: 1px solid #eee5dd;
+  border-radius: 24px;
+  background: #ffffff;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.merchant-offer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.07);
+}
+
+.merchant-allocation-icon {
+  width: 54px;
+  height: 54px;
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background: #fff0e4;
+  font-size: 24px;
+}
+
+.merchant-offer-card > span {
+  color: #777;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.merchant-offer-card h3 {
+  margin: 12px 0;
+  color: #f58220;
+  font-size: 54px;
+  line-height: 1;
+  font-weight: 850;
+  letter-spacing: -2px;
+}
+
+.merchant-offer-card p {
+  max-width: 340px;
+  margin: 0;
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.intown-allocation h3 {
+  color: #292929;
+}
+
+.merchant-offer-example {
+  padding: 38px;
+  border: 1px solid #eee5dd;
+  border-radius: 28px;
+  background: #ffffff;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.045);
+}
+
+.merchant-example-heading > span {
+  color: #f58220;
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: 1.8px;
+}
+
+.merchant-example-heading h3 {
+  margin: 13px 0 10px;
+  color: #171717;
+  font-size: 32px;
+  font-weight: 850;
+  letter-spacing: -1px;
+}
+
+.merchant-example-heading p {
+  margin: 0;
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.merchant-example-purchase {
+  margin-top: 30px;
+  padding: 22px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  border-radius: 16px;
+  background: #fff8f2;
+}
+
+.merchant-example-purchase span,
+.merchant-example-pool span {
+  color: #555;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.merchant-example-purchase strong {
+  color: #171717;
+  font-size: 26px;
+  font-weight: 850;
+}
+
+.merchant-example-pool {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.merchant-example-pool div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.merchant-example-pool div strong {
+  color: #f58220;
+  font-size: 24px;
+  font-weight: 850;
+}
+
+.merchant-pool-amount {
+  color: #171717;
+  font-size: 30px;
+  font-weight: 850;
+}
+
+.merchant-pool-bar {
+  width: 100%;
+  height: 15px;
+  margin: 20px 0 28px;
+  display: flex;
+  overflow: hidden;
+  border-radius: 30px;
+  background: #eee;
+}
+
+.merchant-pool-customer {
+  width: 80%;
+  background: #f58220;
+}
+
+.merchant-pool-intown {
+  width: 20%;
+  background: #292929;
+}
+
+.merchant-example-breakdown {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.merchant-breakdown-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+}
+
+.merchant-breakdown-dot {
+  width: 11px;
+  height: 11px;
+  margin-top: 5px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.customer-dot {
+  background: #f58220;
+}
+
+.intown-dot {
+  background: #292929;
+}
+
+.merchant-breakdown-item div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.merchant-breakdown-item span:not(.merchant-breakdown-dot) {
+  color: #555;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.merchant-breakdown-item strong {
+  color: #171717;
+  font-size: 25px;
+  font-weight: 850;
+}
+
+.merchant-breakdown-item small {
+  color: #999;
+  font-size: 11px;
+}
+
+.merchant-example-total {
+  margin-top: 30px;
+  padding-top: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid #eee;
+}
+
+.merchant-example-total span {
+  color: #555;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.merchant-example-total strong {
+  color: #f58220;
+  font-size: 25px;
+  font-weight: 850;
+}
+
+.merchant-offer-notes {
+  width: 100%;
+  max-width: 1250px;
+  margin: 28px auto 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.merchant-offer-note {
+  min-height: 85px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #f0e6dd;
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+.merchant-note-icon {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #fff0e4;
+  color: #f58220;
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.merchant-offer-note p {
+  margin: 0;
+  color: #555;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .merchant-offer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .merchant-offer-allocation {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .merchant-offer-model {
+    padding: 75px 20px;
+  }
+
+  .merchant-offer-allocation {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .merchant-offer-card {
+    padding: 27px 23px;
+  }
+
+  .merchant-offer-card h3 {
+    font-size: 48px;
+  }
+
+  .merchant-offer-example {
+    padding: 25px 20px;
+    border-radius: 22px;
+  }
+
+  .merchant-example-heading h3 {
+    font-size: 27px;
+  }
+
+  .merchant-example-breakdown {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .merchant-example-purchase {
+    padding: 18px;
+  }
+
+  .merchant-example-purchase span,
+  .merchant-example-pool span {
+    font-size: 12px;
+  }
+
+  .merchant-example-purchase strong {
+    font-size: 22px;
+  }
+
+  .merchant-offer-notes {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .merchant-offer-note {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 380px) {
+  .merchant-offer-model {
+    padding: 65px 16px;
+  }
+
+  .merchant-offer-example {
+    padding: 22px 16px;
+  }
+
+  .merchant-example-heading h3 {
+    font-size: 24px;
+  }
+
+  .merchant-example-total span {
+    font-size: 11px;
+  }
+}
+
