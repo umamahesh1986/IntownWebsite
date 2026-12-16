@@ -100,8 +100,8 @@ const HowItWorks = () => {
             transition={{ duration: 0.8 }}
           >
             <h2>
-              How customers use
-              <span>INtown.</span>
+              How to use customers
+              <span> INtown.</span>
             </h2>
 
             <p>
