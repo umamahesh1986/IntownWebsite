@@ -40,11 +40,7 @@ const HowItWorks = () => {
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.4 }}
-            transition={{
-              duration: 0.8,
-              delay: 0.1,
-              ease: "easeOut",
-            }}
+            transition={{ duration: 0.8, delay: 0.1, ease: "easeOut" }}
           >
             A smarter way to
             <span>discover local commerce.</span>
@@ -54,10 +50,7 @@ const HowItWorks = () => {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.4 }}
-            transition={{
-              duration: 0.7,
-              delay: 0.2,
-            }}
+            transition={{ duration: 0.7, delay: 0.2 }}
           >
             INtown connects discovery, savings, businesses, brands,
             and experiences in one ecosystem.
@@ -71,17 +64,9 @@ const HowItWorks = () => {
             initial={{ opacity: 0, y: 25 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.4 }}
-            transition={{
-              duration: 0.7,
-              delay: 0.3,
-            }}
-            whileHover={{
-              y: -4,
-              scale: 1.02,
-            }}
-            whileTap={{
-              scale: 0.97,
-            }}
+            transition={{ duration: 0.7, delay: 0.3 }}
+            whileHover={{ y: -4, scale: 1.02 }}
+            whileTap={{ scale: 0.97 }}
           >
             Download the INtown App
             <span>↗</span>
@@ -92,6 +77,7 @@ const HowItWorks = () => {
       {/* CUSTOMER JOURNEY */}
       <section className="hiw-customer-journey-section">
         <div className="hiw-container">
+
           <motion.div
             className="hiw-journey-header"
             initial={{ opacity: 0, y: 50 }}
@@ -110,15 +96,19 @@ const HowItWorks = () => {
             </p>
           </motion.div>
 
+          {/* CUSTOMER JOURNEY CARDS */}
           <div className="hiw-journey-grid">
-            {customerSteps.map((step) => (
+            {customerSteps.map((step, index) => (
               <motion.div
                 key={step}
                 className="hiw-journey-card"
                 initial={{ opacity: 0, y: 35 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.6 }}
+                transition={{
+                  duration: 0.6,
+                  delay: index * 0.08,
+                }}
                 whileHover={{ y: -5 }}
               >
                 <div className="hiw-journey-content">
@@ -131,6 +121,21 @@ const HowItWorks = () => {
               </motion.div>
             ))}
           </div>
+
+          {/* SINGLE IMAGE BELOW ALL CARDS */}
+          <motion.div
+            className="hiw-journey-image"
+            initial={{ opacity: 0, y: 40 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.8 }}
+          >
+            <img
+              src="/images/howitworkes.png"
+              alt="INtown customer journey flow"
+            />
+          </motion.div>
+
         </div>
       </section>
 
@@ -144,9 +149,7 @@ const HowItWorks = () => {
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8 }}
           >
-            <span className="hiw-section-label">
-              For Customers
-            </span>
+            <span className="hiw-section-label">For Customers</span>
 
             <h2>
               Discover what is
@@ -159,10 +162,7 @@ const HowItWorks = () => {
             initial={{ opacity: 0, y: 60 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
-            transition={{
-              duration: 0.8,
-              delay: 0.15,
-            }}
+            transition={{ duration: 0.8, delay: 0.15 }}
           >
             <FlowItem number="01" title="Discover" />
             <FlowArrow />
@@ -185,9 +185,7 @@ const HowItWorks = () => {
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8 }}
           >
-            <span className="hiw-section-label">
-              For Merchants
-            </span>
+            <span className="hiw-section-label">For Merchants</span>
 
             <h2>
               Turn nearby visibility
@@ -200,10 +198,7 @@ const HowItWorks = () => {
             initial={{ opacity: 0, y: 60 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
-            transition={{
-              duration: 0.8,
-              delay: 0.15,
-            }}
+            transition={{ duration: 0.8, delay: 0.15 }}
           >
             <FlowItem number="01" title="List" />
             <FlowArrow />
@@ -226,9 +221,7 @@ const HowItWorks = () => {
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8 }}
           >
-            <span className="hiw-section-label">
-              For Brands
-            </span>
+            <span className="hiw-section-label">For Brands</span>
 
             <h2>
               Move from online discovery
@@ -241,10 +234,7 @@ const HowItWorks = () => {
             initial={{ opacity: 0, y: 60 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
-            transition={{
-              duration: 0.8,
-              delay: 0.15,
-            }}
+            transition={{ duration: 0.8, delay: 0.15 }}
           >
             <FlowItem number="01" title="Partner" />
             <FlowArrow />
@@ -269,9 +259,7 @@ const HowItWorks = () => {
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8 }}
           >
-            <span className="hiw-section-label">
-              Ecosystem Visual
-            </span>
+            <span className="hiw-section-label">Ecosystem Visual</span>
 
             <h2>
               Customers
@@ -286,26 +274,18 @@ const HowItWorks = () => {
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true, amount: 0.3 }}
-            transition={{
-              duration: 0.9,
-              ease: "easeOut",
-            }}
+            transition={{ duration: 0.9, ease: "easeOut" }}
           >
             <motion.div
               className="hiw-network-card"
-              whileHover={{
-                y: -6,
-                scale: 1.03,
-              }}
+              whileHover={{ y: -6, scale: 1.03 }}
             >
               <strong>Customers</strong>
             </motion.div>
 
             <motion.div
               className="hiw-network-arrow"
-              animate={{
-                x: [0, 8, 0],
-              }}
+              animate={{ x: [0, 8, 0] }}
               transition={{
                 duration: 1.8,
                 repeat: Infinity,
@@ -317,12 +297,9 @@ const HowItWorks = () => {
 
             <motion.div
               className="hiw-network-core"
-              whileHover={{
-                scale: 1.05,
-              }}
+              whileHover={{ scale: 1.05 }}
             >
               <strong>INtown</strong>
-
               <small>
                 The connective layer
                 of local commerce
@@ -331,9 +308,7 @@ const HowItWorks = () => {
 
             <motion.div
               className="hiw-network-arrow"
-              animate={{
-                x: [0, -8, 0],
-              }}
+              animate={{ x: [0, -8, 0] }}
               transition={{
                 duration: 1.8,
                 repeat: Infinity,
@@ -345,10 +320,7 @@ const HowItWorks = () => {
 
             <motion.div
               className="hiw-network-card"
-              whileHover={{
-                y: -6,
-                scale: 1.03,
-              }}
+              whileHover={{ y: -6, scale: 1.03 }}
             >
               <strong>D2C Brands</strong>
             </motion.div>
@@ -365,25 +337,14 @@ const HowItWorks = () => {
               <motion.div
                 key={item}
                 className="hiw-ecosystem-item"
-                initial={{
-                  opacity: 0,
-                  y: 30,
-                }}
-                whileInView={{
-                  opacity: 1,
-                  y: 0,
-                }}
-                viewport={{
-                  once: true,
-                  amount: 0.2,
-                }}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.2 }}
                 transition={{
                   duration: 0.5,
                   delay: index * 0.1,
                 }}
-                whileHover={{
-                  y: -5,
-                }}
+                whileHover={{ y: -5 }}
               >
                 {item}
               </motion.div>
@@ -392,22 +353,10 @@ const HowItWorks = () => {
 
           <motion.p
             className="hiw-ecosystem-description"
-            initial={{
-              opacity: 0,
-              y: 30,
-            }}
-            whileInView={{
-              opacity: 1,
-              y: 0,
-            }}
-            viewport={{
-              once: true,
-              amount: 0.3,
-            }}
-            transition={{
-              duration: 0.7,
-              delay: 0.2,
-            }}
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.7, delay: 0.2 }}
           >
             INtown connects{" "}
             <strong>local stores, services, experiences,</strong>{" "}
@@ -427,12 +376,8 @@ const FlowItem = ({ number, title }) => {
   return (
     <motion.div
       className="hiw-flow-item"
-      whileHover={{
-        y: -6,
-      }}
-      transition={{
-        duration: 0.25,
-      }}
+      whileHover={{ y: -6 }}
+      transition={{ duration: 0.25 }}
     >
       <small>{number}</small>
       <h3>{title}</h3>
@@ -445,9 +390,7 @@ const FlowArrow = () => {
   return (
     <motion.div
       className="hiw-flow-arrow"
-      animate={{
-        x: [0, 6, 0],
-      }}
+      animate={{ x: [0, 6, 0] }}
       transition={{
         duration: 1.5,
         repeat: Infinity,
